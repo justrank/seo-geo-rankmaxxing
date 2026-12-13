@@ -19,9 +19,10 @@ jobs:
       - run: python3 tools/build_release.py citations.json
       - name: Tag matches the plugin version
         run: test "$GITHUB_REF_NAME" = "v$(jq -r .version .claude-plugin/plugin.json)"
-      # Two assets on purpose: with exactly one, `gemini extensions install` takes it for the extension archive.
+      - run: python3 tools/build_openai_directory.py --zip rankmaxxing-openai.zip
+      # More than one asset on purpose: with exactly one, `gemini extensions install` takes it for the extension archive.
       - run: sha256sum citations.json > citations.json.sha256
       - run: python3 tools/release_notes.py "$GITHUB_REF_NAME" > release-notes.md
-      - run: gh release create "$GITHUB_REF_NAME" citations.json citations.json.sha256 --verify-tag --title "$GITHUB_REF_NAME" --notes-file release-notes.md
+      - run: gh release create "$GITHUB_REF_NAME" citations.json citations.json.sha256 rankmaxxing-openai.zip --verify-tag --title "$GITHUB_REF_NAME" --notes-file release-notes.md
         env:
           GH_TOKEN: ${{ github.token }}

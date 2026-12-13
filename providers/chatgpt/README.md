@@ -1,4 +1,4 @@
-# Rankmaxxing: SEO + GEO skills, by JustRank: package for chats without skill upload (version 0.1.7)
+# SEO GEO Rankmaxxing, by JustRank: package for chats without skill upload (version 0.1.8)
 
 SEO and GEO skills: get your business listed, cited and found by search and AI engines.
 Homepage: https://justrank.it/rankmaxxing

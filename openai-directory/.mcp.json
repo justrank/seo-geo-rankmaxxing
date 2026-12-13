@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "justrank": {
+      "url": "https://justrank.it/api/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://justrank.it/oauth/authorize",
+            "tokenUrl": "https://justrank.it/oauth/token",
+            "registrationUrl": "https://justrank.it/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

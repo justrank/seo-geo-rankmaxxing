@@ -1,4 +1,4 @@
-# Rankmaxxing
+# SEO GEO Rankmaxxing
 
 Free SEO + GEO skills by JustRank: https://justrank.it/rankmaxxing
 

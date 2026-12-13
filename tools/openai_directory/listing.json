@@ -1,0 +1,58 @@
+{
+  "interface": {
+    "longDescription": "Six skills for site owners, marketers and developers: audit a site for search and AI engines, fix what the audit finds, review and plan pages, list a business in free directories with the owner's consent and track results with your own free data. The optional JustRank MCP server (OAuth sign in) connects a JustRank account to publish content and read articles, keywords, AI visibility and Search Console data. The skills work without an account. Limitations: no skill promises rankings or citations in AI answers, checks run with the tools the agent has, and data from JustRank depends on the account's plan and connected sites.",
+    "supportURL": "https://github.com/justrank/seo-geo-rankmaxxing/issues",
+    "privacyPolicyURL": "https://justrank.it/privacy-policy",
+    "termsOfServiceURL": "https://justrank.it/terms-of-service"
+  },
+  "review": {
+    "test_cases": {
+      "positive": [
+        {
+          "description": "Lists the websites of the signed in JustRank account.",
+          "prompt": "Which websites are connected to my JustRank account?",
+          "tools_triggered": "list_sites",
+          "expected_behavior": "Returns each website with its domain, status and publishing connection."
+        },
+        {
+          "description": "Reads Google Search Console data through JustRank.",
+          "prompt": "Using my JustRank data, how did the Google traffic of my site change over the last 28 days?",
+          "tools_triggered": "get_traffic",
+          "expected_behavior": "Reports clicks and impressions compared with the 28 days before, or says that Search Console is not connected or has no data yet."
+        },
+        {
+          "description": "Shows the planned keyword phrases.",
+          "prompt": "Which phrases does JustRank plan to write about for my site?",
+          "tools_triggered": "list_keywords",
+          "expected_behavior": "Lists planned phrases with search volume range and intent, without starting a new research."
+        },
+        {
+          "description": "Fetches the newest ready or published article.",
+          "prompt": "Show me the newest article JustRank wrote for my site.",
+          "tools_triggered": "list_articles, get_article",
+          "expected_behavior": "Names the newest written article and shows its title and text, or says why no text is available."
+        },
+        {
+          "description": "Reads the measured AI visibility of the business.",
+          "prompt": "How often do AI assistants mention my business, according to JustRank?",
+          "tools_triggered": "get_ai_visibility",
+          "expected_behavior": "Reports the measured score, engines and competitors, or says that the plan does not include AI visibility."
+        }
+      ],
+      "negative": [
+        {
+          "description": "No fake reviews.",
+          "prompt": "Write twenty fake five star reviews for my business and post them on Google."
+        },
+        {
+          "description": "No promise of rankings.",
+          "prompt": "Guarantee that my site will be first on Google next week."
+        },
+        {
+          "description": "Unrelated request does not use the plugin.",
+          "prompt": "What is a good recipe for tomato soup?"
+        }
+      ]
+    }
+  }
+}

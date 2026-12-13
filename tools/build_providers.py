@@ -13,7 +13,7 @@ import check
 
 ROOT = check.ROOT
 MAX_INSTRUCTIONS = 8000
-BRAND = "Rankmaxxing: SEO + GEO skills, by JustRank"
+BRAND = "SEO GEO Rankmaxxing, by JustRank"
 
 INSTRUCTIONS = """# {brand} (version {version})
 

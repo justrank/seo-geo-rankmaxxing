@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.8
+
+- The plugin is now named `seo-geo-rankmaxxing` (shown as SEO GEO Rankmaxxing), so the install
+  command ends with `seo-geo-rankmaxxing@justrank`. Claude Code moves existing installs when the
+  marketplace updates; in other tools remove `rankmaxxing` and install again. The entry skill keeps
+  the name `rankmaxxing`.
+- `openai-directory/`: the variant for the OpenAI plugin directory, with the optional JustRank MCP
+  server, listing fields and no executable files. Built by `tools/build_openai_directory.py`.
+- Releases carry `rankmaxxing-openai.zip`, the upload package of that variant.
+
 ## 0.1.7
 
 - READMEs (English and Polish) open with answers: what the audit checks, an example prompt, an
