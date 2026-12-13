@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Business directory entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "url",
+    "add_url",
+    "country",
+    "scope",
+    "industries",
+    "business_types",
+    "geo_value",
+    "method",
+    "human_steps",
+    "free",
+    "notes",
+    "last_verified"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "url": {
+      "type": "string",
+      "pattern": "https?://[^\\s/]+\\.[^\\s/]+(/\\S*)?"
+    },
+    "add_url": {
+      "type": "string",
+      "pattern": "https?://[^\\s/]+\\.[^\\s/]+(/\\S*)?"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "[A-Z]{2}|global"
+    },
+    "scope": {
+      "type": "string",
+      "description": "global, national, industry or local:<city slug>"
+    },
+    "industries": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "general",
+          "business",
+          "health",
+          "beauty",
+          "fitness",
+          "home-services",
+          "construction",
+          "interiors",
+          "garden",
+          "cleaning",
+          "security",
+          "automotive",
+          "transport",
+          "legal",
+          "finance",
+          "accounting",
+          "real-estate",
+          "marketing",
+          "it",
+          "software",
+          "ai-tools",
+          "startups",
+          "manufacturing",
+          "retail",
+          "food",
+          "hospitality",
+          "tourism",
+          "events",
+          "weddings",
+          "photography",
+          "education",
+          "childcare",
+          "senior-care",
+          "pets",
+          "funeral",
+          "agriculture",
+          "translation",
+          "architecture"
+        ]
+      }
+    },
+    "business_types": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "local-service",
+          "ecommerce",
+          "b2b",
+          "saas",
+          "hospitality"
+        ]
+      }
+    },
+    "geo_value": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "method": {
+      "enum": [
+        "form",
+        "account",
+        "claim",
+        "owner-verification"
+      ]
+    },
+    "human_steps": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "captcha",
+          "sms",
+          "email-confirm",
+          "phone-call"
+        ]
+      }
+    },
+    "free": {
+      "const": true
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "last_verified": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "YYYY-MM-DD"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+    "secret": "rankmaxxing-test-secret-not-for-production",
+    "cases": [
+        {
+            "name": "connection test",
+            "timestamp": 1755859200,
+            "nonce": "9f1c3b7e2a4d5061c8f30b9e7a1d2c4b",
+            "method": "POST",
+            "path": "/articles",
+            "body": "{\"envelope_version\":\"1\",\"event\":\"connection.test\",\"article\":null,\"remote_id\":null}",
+            "signature": "cef12ae0426f4b6008b3668e7177cb5ca9b301bf23f3a7d99cf7a6289147d92f"
+        },
+        {
+            "name": "publish with non-ASCII text and slashes",
+            "timestamp": 1755859260,
+            "nonce": "00112233445566778899aabbccddeeff",
+            "method": "POST",
+            "path": "/api/justrank/articles",
+            "body": "{\"event\":\"article.publish\",\"article\":{\"title\":\"Jak wybrać ekspres\",\"html\":\"<p>zażółć</p>\\n\",\"canonical_url\":\"https://sklep.example/a/\"}}",
+            "signature": "d7b665718a9ef9e104f9ec132c44c544fdcc493b88af1d1baad9e07732a45ae4"
+        },
+        {
+            "name": "delete at the root path",
+            "timestamp": 1755859320,
+            "nonce": "ffeeddccbbaa99887766554433221100",
+            "method": "post",
+            "path": "/",
+            "body": "{\"event\":\"article.delete\",\"remote_id\":\"5531\"}",
+            "signature": "6c0288d432daf75a207b483099498cd9516982a00b9436a46039e4f9dd8519bd"
+        },
+        {
+            "name": "article list read with an empty body",
+            "timestamp": 1755859380,
+            "nonce": "4d0e8b2a7c1f9e3605b8d2a4c7f1e09b",
+            "method": "GET",
+            "path": "/posts",
+            "body": "",
+            "signature": "eb7e940ac4686b0f387fa8670da46d923ed4e6b63c5ecd797a79a006da2119e3"
+        }
+    ]
+}

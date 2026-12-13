@@ -1,0 +1,24 @@
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+      - run: python3 -m unittest discover tests
+      - run: python3 tools/check.py
+        env:
+          FORBIDDEN_TERMS: ${{ secrets.FORBIDDEN_TERMS }}
+      - run: python3 tools/build_release.py citations.json
+      - name: Tag matches the plugin version
+        run: test "$GITHUB_REF_NAME" = "v$(jq -r .version .claude-plugin/plugin.json)"
+      - run: gh release create "$GITHUB_REF_NAME" citations.json --verify-tag --title "$GITHUB_REF_NAME" --notes "Changes are listed in CHANGELOG.md."
+        env:
+          GH_TOKEN: ${{ github.token }}
