@@ -53,8 +53,8 @@ project files), and say which you found.
 2. Build the receiver, and the blog parts that are missing (list, post, categories, sitemap, RSS,
    Article JSON-LD, Open Graph).
 3. Test locally until everything passes, as described below.
-4. Deploy the way the project deploys, after the user agrees. Put the secret in the
-   production secret storage.
+4. Deploy the way the project deploys, after the user agrees. The user sets the secret
+   in the deployed receiver.
 5. Run the test again against the public `https` address.
 6. The user enters the endpoint URL, the secret and the optional article list URL in the JustRank
    panel and presses **Test and connect**, then **Send a test article**. They type the secret

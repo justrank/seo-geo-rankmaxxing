@@ -30,7 +30,8 @@ without running JavaScript.
 - Delivery `id` in a table with a unique key; a repeat returns the stored answer.
 - Spent nonces in a shared store (cache or table with expiry), 600 seconds. Process memory is not
   enough with more than one instance.
-- The secret in the host's secret storage, at least 32 random bytes. Never in the repo.
+- The secret: `YOUR_API_KEY` in the examples, the value the user gives for this connection, at
+  least 32 random bytes. Never commit the real one.
 
 ## Delivery logic (same in every stack)
 
@@ -68,7 +69,7 @@ nonce, parse JSON, call `handleDelivery`. Any failed check: `401` with no explan
 - A trailing slash or `www` redirect: enter the final address in the panel.
 - An HTML answer (catch-all route, SPA fallback): the test fails even with status 200.
 - Parsing the body and re-encoding it before hashing.
-- A secret missing in the production environment (works locally, 401 live).
+- The live receiver holds a different secret than the panel (works locally, 401 live).
 
 ## Next.js (App Router)
 
@@ -80,7 +81,7 @@ export async function POST(request: Request) {
   const raw = Buffer.from(await request.arrayBuffer()) // before any parsing
   const header = (name: string) => request.headers.get(name)
   const path = new URL(request.url).pathname
-  if (!signatureOk(raw, header, 'POST', path, justrankSecret)) return new Response(null, { status: 401 })
+  if (!signatureOk(raw, header, 'POST', path, 'YOUR_API_KEY')) return new Response(null, { status: 401 })
   if (!(await store.claimNonce(header('x-nonce')!, 600))) return new Response(null, { status: 401 })
 
   const { status, body } = await handleDelivery(JSON.parse(raw.toString('utf8')), store)
@@ -131,14 +132,13 @@ export const POST: APIRoute = async ({ request }) => {
 ```php
 $raw = $request->getContent();                                  // raw bytes
 $path = parse_url($request->getRequestUri(), PHP_URL_PATH);     // as signed
-abort_unless(signature_ok($raw, $request->server->all(), 'POST', $path, config('services.justrank.secret')), 401);
+abort_unless(signature_ok($raw, $request->server->all(), 'POST', $path, 'YOUR_API_KEY'), 401);
 abort_unless(Cache::add('justrank:'.$request->header('X-Nonce'), true, 600), 401);
 ```
 
 - Posts: migration with unique `external_id`, `updateOrCreate` on it; a `deliveries` table.
 - Blog pages: `web.php` routes with Blade views. Sitemap and RSS: routes returning an XML view with
   `Content-Type: application/xml`.
-- After changing env values on the server, rebuild the config cache.
 
 ## Nuxt
 

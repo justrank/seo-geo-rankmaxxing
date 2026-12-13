@@ -18,6 +18,7 @@ FORBIDDEN = {
     "script folder": r"\bscripts/",
     "environment variable": r"\$\{?[A-Z][A-Z0-9_]{2,}",
     "environment read": r"getenv|process\.env|os\.environ|import\.meta\.env|\benv\(|\bexport [A-Z_]+=",
+    "secret taken from the machine": r"secret storage|config\('services\.|justrankSecret|production environment",
     "stored login read": r"print-access-token|application-default",
     "download and run": r"git clone|\b(curl|wget)\b[^\n]*\|\s*(sudo\s+)?(ba|z)?sh\b|\biex\b|\bnpx\b",
     "shebang": r"(?m)^#!",

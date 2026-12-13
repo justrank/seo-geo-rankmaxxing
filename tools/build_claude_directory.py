@@ -89,14 +89,19 @@ EDITS = {
     "seo-content-blog/SKILL.md": [
         text("using the scripts below.", "as described below."),
         text("Put `JUSTRANK_SECRET` in the\n   production environment.",
-             "Put the secret in the\n   production secret storage."),
+             "The user sets the secret\n   in the deployed receiver."),
         section("### Scripts", "content-tests"),
     ],
     "seo-content-blog/references/blog-module.md": [
+        text("config('services.justrank.secret')", "'YOUR_API_KEY'"),
+        text("- A secret missing in the production environment (works locally, 401 live).",
+             "- The live receiver holds a different secret than the panel (works locally, 401 live)."),
+        text("- After changing env values on the server, rebuild the config cache.\n", ""),
         text("The secret in an environment variable (`JUSTRANK_SECRET`), at least 32 random bytes:\n"
              "  `openssl rand -hex 32`. Never in the repo.",
-             "The secret in the host's secret storage, at least 32 random bytes. Never in the repo."),
-        text("process.env.JUSTRANK_SECRET!", "justrankSecret"),
+             "The secret: `YOUR_API_KEY` in the examples, the value the user gives for this connection, at\n"
+             "  least 32 random bytes. Never commit the real one."),
+        text("process.env.JUSTRANK_SECRET!", "'YOUR_API_KEY'"),
         line("1. Run locally, then `scripts/send_test.py",
              "1. Run locally, then follow `testing-receiver.md` against `http://localhost:<port>/api/justrank/articles`\n"
              "   and the article list at `/api/justrank/posts`."),
@@ -111,7 +116,7 @@ EDITS = {
              "// Set the three values below: the secret, the public address of the site and a\n"
              "// writable directory outside the web root. Never commit the real secret."),
         text("$secret = getenv('JUSTRANK_SECRET') ?: exit(http_response_code(500));",
-             "$secret = 'YOUR_API_KEY';   // load it from your server's secret storage"),
+             "$secret = 'YOUR_API_KEY';   // the value the user gives for this connection"),
         text("getenv('BLOG_BASE_URL') ?: 'https://example.com'", "'https://example.com'"),
         text("getenv('BLOG_DATA') ?: dirname", "dirname"),
     ],

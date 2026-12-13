@@ -412,7 +412,7 @@ On a web server, route `/articles`, `/posts` and `/blog/*` to this file. If a pr
 // Set the three values below: the secret, the public address of the site and a
 // writable directory outside the web root. Never commit the real secret.
 
-$secret = 'YOUR_API_KEY';   // load it from your server's secret storage
+$secret = 'YOUR_API_KEY';   // the value the user gives for this connection
 $base = rtrim('https://example.com', '/');
 $dir = dirname(__DIR__) . '/blog-data';
 is_dir($dir) || mkdir($dir, 0700, true);
