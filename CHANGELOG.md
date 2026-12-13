@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.4
+
+- `SECURITY.md` with the address for vulnerability reports.
+- GitHub Actions pinned to commit SHAs, with weekly Dependabot updates.
+- Token export examples in the monitor references no longer read as hardcoded secrets to scanners.
+
 ## 0.1.3
 
 - `CITATION.cff`, so that GitHub shows "Cite this repository".

@@ -25,7 +25,7 @@ Install the Google Cloud CLI (https://cloud.google.com/sdk/docs/install), then:
 gcloud auth application-default login \
   --client-id-file="$HOME/client_secret.json" \
   --scopes=https://www.googleapis.com/auth/cloud-platform,https://www.googleapis.com/auth/webmasters.readonly,https://www.googleapis.com/auth/analytics.readonly
-export GSC_ACCESS_TOKEN="$(gcloud auth application-default print-access-token)"
+export GSC_ACCESS_TOKEN=$(gcloud auth application-default print-access-token)
 python3 <skill>/scripts/gsc.py sites
 ```
 

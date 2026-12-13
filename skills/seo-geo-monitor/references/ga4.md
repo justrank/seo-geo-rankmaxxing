@@ -6,7 +6,7 @@ Free. The user needs at least the Viewer role on the GA4 property.
 
 1. Do the Google Cloud steps in [search-console.md](search-console.md) and enable **Google
    Analytics Data API**. The login command there already asks for the `analytics.readonly` scope.
-2. `export GA4_ACCESS_TOKEN="$(gcloud auth application-default print-access-token)"`
+2. `export GA4_ACCESS_TOKEN=$(gcloud auth application-default print-access-token)`
 3. Property id: GA4, Admin, Property settings. A number, not the `G-` measurement id.
    `export GA4_PROPERTY_ID=<number>`
 
