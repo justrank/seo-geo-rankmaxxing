@@ -8,6 +8,10 @@
   },
   "homepage": "https://justrank.it/rankmaxxing",
   "repository": "https://github.com/justrank/seo-geo-rankmaxxing",
+  "documentationUrl": "https://github.com/justrank/seo-geo-rankmaxxing#readme",
+  "supportUrl": "https://github.com/justrank/seo-geo-rankmaxxing/issues",
+  "privacyPolicyUrl": "https://justrank.it/privacy-policy",
+  "termsOfServiceUrl": "https://justrank.it/terms-of-service",
   "license": "MIT",
   "keywords": [
     "seo",

@@ -220,7 +220,6 @@ def build(root=ROOT):
     """Return {path inside claude-directory/: bytes}."""
     files = {}
     manifest = json.loads((root / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
-    manifest.pop("repository", None)
     files[".claude-plugin/plugin.json"] = (json.dumps(manifest, indent=2) + "\n").encode()
     files[".claude-plugin/icon.png"] = (root / "assets" / "icon.png").read_bytes()
     files["README.md"] = (root / EXTRA / "README.md").read_bytes()
