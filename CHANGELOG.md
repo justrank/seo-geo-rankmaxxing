@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+- Poland directory list: restored 20 entries. Services where a free company profile is not
+  confirmed are marked as requiring an account. Only duplicates stay removed.
+
 ## 0.1.1
 
 - Store manifests for Cursor, Gemini CLI, Antigravity and the OpenAI plugin directory, with icons in
