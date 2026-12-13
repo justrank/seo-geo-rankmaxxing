@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these skills or the directory data, please cite them as below."
+title: "Rankmaxxing: SEO + GEO skills"
+type: software
+authors:
+  - name: "JustRank"
+    website: "https://justrank.it"
+url: "https://justrank.it/rankmaxxing"
+repository-code: "https://github.com/justrank/seo-geo-rankmaxxing"
+license: MIT
+version: "0.1.3"
+date-released: "2026-12-13"

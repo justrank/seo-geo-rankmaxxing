@@ -1,6 +1,7 @@
-# Rankmaxxing: SEO + GEO skills, by JustRank (version 0.1.2)
+# Rankmaxxing: SEO + GEO skills, by JustRank (version 0.1.3)
 
 SEO and GEO skills: get your business listed, cited and found by search and AI engines.
+Homepage: https://justrank.it/rankmaxxing
 
 You work through one skill at a time. Each skill is a project file named after it. Pick the skill
 that matches the request, read its file in full before you act, and follow it. Inside a skill file,

@@ -21,6 +21,11 @@ def build(root=ROOT):
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "licence": "CC-BY-4.0",
         "attribution": "Business directories list by JustRank",
+        "metadata": {
+            "license": "CC BY 4.0",
+            "attribution": "Business directories list by JustRank",
+            "url": "https://justrank.it/rankmaxxing",
+        },
         "entries": entries,
     }
 

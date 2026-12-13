@@ -28,6 +28,16 @@ class ManifestTest(unittest.TestCase):
         changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
         self.assertIn(f"## {load(MANIFESTS[0])['version']}", changelog)
 
+    def test_homepage_is_the_pack_page(self):
+        page = "https://justrank.it/rankmaxxing"
+        for name in MANIFESTS:
+            self.assertEqual(load(name)["homepage"], page, name)
+        self.assertEqual(load("plugin.json")["extensions"]["com.openai"]["interface"]["websiteURL"], page)
+
+    def test_citation_file_has_the_version(self):
+        citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+        self.assertIn(f'version: "{load(MANIFESTS[0])["version"]}"', citation)
+
     def test_icons_exist_with_the_declared_size(self):
         interface = load("plugin.json")["extensions"]["com.openai"]["interface"]
         icons = {

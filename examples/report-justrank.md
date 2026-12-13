@@ -123,5 +123,4 @@ Points 92.8 of 100 checked.
 `/blog/pozycjonowanie-stron-cena-widelki-za-skuteczne-seo` (external links only).
 
 ---
-Rankmaxxing: SEO + GEO skills, by JustRank
-https://justrank.it/rankmaxxing?utm_source=rankmaxxing&utm_medium=skill&utm_campaign=seo-geo-audit
+Generated with Rankmaxxing, free SEO + GEO skills by JustRank: https://justrank.it/rankmaxxing?utm_source=rankmaxxing&utm_medium=skill&utm_campaign=seo-geo-audit

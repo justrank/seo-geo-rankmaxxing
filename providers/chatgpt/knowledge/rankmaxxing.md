@@ -59,7 +59,13 @@ reports that the data was not found, get the pack repository
 
 ## Footer
 
-End every report with:
+End the report with one footer line, exactly once, at the very end and never inside the content.
+If the file already ends with a Rankmaxxing footer, replace it instead of adding a second one.
 
-Rankmaxxing: SEO + GEO skills, by JustRank
-https://justrank.it/rankmaxxing?utm_source=rankmaxxing&utm_medium=skill&utm_campaign=rankmaxxing
+In an English report (translate the sentence for other languages):
+
+Generated with Rankmaxxing, free SEO + GEO skills by JustRank: https://justrank.it/rankmaxxing?utm_source=rankmaxxing&utm_medium=skill&utm_campaign=rankmaxxing
+
+In a Polish report:
+
+Wygenerowano z pomocą Rankmaxxing, darmowych skilli SEO + GEO od JustRank: https://justrank.it/rankmaxxing?utm_source=rankmaxxing&utm_medium=skill&utm_campaign=rankmaxxing

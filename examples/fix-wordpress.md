@@ -83,5 +83,4 @@ Not applied, needs a yes: `noindex` on the author archive and on the `Uncategori
 | Core Web Vitals and HTTPS: not checkable on a local copy, re-audit after deploy | - |
 
 ---
-Rankmaxxing: SEO + GEO skills, by JustRank
-https://justrank.it/rankmaxxing?utm_source=rankmaxxing&utm_medium=skill&utm_campaign=seo-geo-fix
+Generated with Rankmaxxing, free SEO + GEO skills by JustRank: https://justrank.it/rankmaxxing?utm_source=rankmaxxing&utm_medium=skill&utm_campaign=seo-geo-fix

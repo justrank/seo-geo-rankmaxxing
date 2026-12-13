@@ -96,11 +96,16 @@ class DataFilesTest(unittest.TestCase):
 
     def test_release_bundle_shape(self):
         bundle = build_release.build(ROOT)
-        self.assertEqual(list(bundle), ["version", "generated_at", "licence", "attribution", "entries"])
+        self.assertEqual(list(bundle), ["version", "generated_at", "licence", "attribution", "metadata", "entries"])
         plugin = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
         self.assertEqual(bundle["version"], plugin["version"])
         self.assertEqual(bundle["licence"], "CC-BY-4.0")
         self.assertEqual(bundle["attribution"], "Business directories list by JustRank")
+        self.assertEqual(bundle["metadata"], {
+            "license": "CC BY 4.0",
+            "attribution": "Business directories list by JustRank",
+            "url": "https://justrank.it/rankmaxxing",
+        })
         self.assertIsNotNone(datetime.fromisoformat(bundle["generated_at"]).tzinfo)
         files = (ROOT / "data" / "citations").glob("*.json")
         total = sum(len(json.loads(path.read_text(encoding="utf-8"))) for path in files)

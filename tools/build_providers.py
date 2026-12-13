@@ -18,6 +18,7 @@ BRAND = "Rankmaxxing: SEO + GEO skills, by JustRank"
 INSTRUCTIONS = """# {brand} (version {version})
 
 {description}
+Homepage: https://justrank.it/rankmaxxing
 
 You work through one skill at a time. Each skill is a project file named after it. Pick the skill
 that matches the request, read its file in full before you act, and follow it. Inside a skill file,
@@ -41,6 +42,7 @@ paths such as `references/x.md` or `templates/x.md` are sections of that same fi
 README = """# {brand}: package for chats without skill upload (version {version})
 
 {description}
+Homepage: https://justrank.it/rankmaxxing
 
 For ChatGPT plans that cannot upload skills, and for any other chat that accepts project
 instructions and files. If your assistant reads Agent Skills, install the skills instead.

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.3
+
+- `CITATION.cff`, so that GitHub shows "Cite this repository".
+- READMEs open with a direct answer to what the pack is; section headings are questions.
+- Reports end with one footer line, in English or Polish.
+- `citations.json` carries a `metadata` object with the data licence and attribution.
+- Manifests point to the pack page, https://justrank.it/rankmaxxing.
+- Social preview image in `assets/social-preview.png`.
+
 ## 0.1.2
 
 - Poland directory list: restored 20 entries. Services where a free company profile is not
