@@ -1,15 +1,86 @@
 # Rankmaxxing: SEO + GEO skills
 
 Rankmaxxing to darmowa paczka sześciu skilli SEO i GEO z otwartym kodem dla agentów AI, takich jak
-Claude Code, Codex, Cursor, Gemini CLI i Antigravity, od [JustRank](https://justrank.it/rankmaxxing).
-Robi audyt strony, naprawia znalezione błędy, za Twoją zgodą dodaje firmę do darmowych katalogów,
-pomaga z treściami i śledzi efekty. Kod i skille są na licencji MIT, dane katalogów na CC BY 4.0.
+Claude Code, Codex, Cursor, Gemini CLI i Antigravity, od zespołu JustRank (by the JustRank team).
+Jej audyt czyta Twoją stronę i daje wynik 0-100 z listą zadań; pozostałe skille naprawiają błędy,
+za Twoją zgodą dodają firmę do darmowych katalogów, pomagają z treściami i śledzą efekty.
+[Strona paczki](https://justrank.it/rankmaxxing). Wersja 0.1.7, aktualizacja 2026-12-13.
 
 [English](README.md)
 
 Skille mają format Agent Skills (`SKILL.md`), są napisane po angielsku i odpowiadają w Twoim języku.
 SEO to widoczność w wyszukiwarkach. GEO (generative engine optimisation) to bycie czytanym i
-cytowanym przez asystentów AI.
+cytowanym przez asystentów AI. Kod i skille są na licencji MIT, dane katalogów na CC BY 4.0.
+
+## Co sprawdza audyt SEO i GEO?
+
+Skill [`seo-geo-audit`](skills/seo-geo-audit/SKILL.md) czyta tylko publiczne strony i sprawdza:
+
+- **Indeksowanie**: kody odpowiedzi, przekierowania, `robots.txt`, sitemap, canonical, `noindex`,
+  powtórzone tytuły.
+- **Dostęp botów AI**: czy boty wyszukiwarek i AI (m.in. Googlebot, Bingbot, GPTBot, OAI-SearchBot,
+  ClaudeBot i PerplexityBot) są wpuszczone i dostają tę samą stronę co przeglądarka, oraz `llms.txt`.
+- **Renderowanie**: czy treść jest widoczna bez JavaScript.
+- **Dane strukturalne**: typy i błędy JSON-LD.
+- **Elementy strony**: tytuły, opisy, nagłówki, obrazy, linki, język i tagi społecznościowe.
+- **Szybkość**: Core Web Vitals z PageSpeed Insights.
+- **Bezpieczeństwo**: HTTPS i nagłówki bezpieczeństwa.
+- **Sygnały o firmie**: czy widać, kto stoi za stroną i jak się skontaktować.
+- **Cytowalność**: daty, autorzy, źródła i nagłówki, dzięki którym fragment łatwo zacytować.
+- **Dodatkowe testy** dla sklepów, firm lokalnych i stron wielojęzycznych.
+
+To, czego nie dało się sprawdzić, trafia do raportu jako niesprawdzone, nigdy jako zaliczone. Wagi
+są w [`scoring.md`](skills/seo-geo-audit/references/scoring.md). Wynik nie obiecuje pozycji ani
+cytowań.
+
+## Jak zrobić audyt GEO mojej strony?
+
+Zainstaluj paczkę (niżej) i poproś agenta, na przykład:
+
+```text
+zrób audyt GEO mojej strony https://twojastrona.pl
+```
+
+Raport zapisuje się w projekcie w `rankmaxxing/report.md`.
+
+## Jak wygląda przykładowy raport z audytu?
+
+Skrócony fragment [`examples/report-justrank.md`](examples/report-justrank.md), prawdziwego
+przebiegu na naszej stronie justrank.it (raport po angielsku; Twój będzie w języku prośby):
+
+```text
+Score: 93/100
+
+pass     robots.txt allows Googlebot, Bingbot, GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot
+pass     the home page sends 2667 words without JavaScript
+partial  no content-security-policy header
+fail     three sampled articles have no link to an external source
+
+P2  Link the sources behind numbers and claims   fixed_by: seo-content-blog
+P2  Add width and height to images               fixed_by: seo-geo-fix
+```
+
+Jest też [przykład poprawek na WordPress](examples/fix-wordpress.md).
+
+## Ile katalogów firm jest w paczce?
+
+363 darmowe pozycje: 100 globalnych ([`global.json`](data/citations/global.json)) i 263 polskie
+([`pl.json`](data/citations/pl.json)). Każdy wpis mówi, jak dodać firmę i kiedy był ostatnio
+sprawdzony; część polskich wpisów nie ma jeszcze daty sprawdzenia.
+
+## Czym jest JustRank i czy ma serwer MCP?
+
+[JustRank](https://justrank.it/rankmaxxing) to płatna usługa SEO: znajduje frazy, których ludzie
+szukają, pisze i publikuje pod nie artykuły i raportuje wyniki z Search Console. Paczkę napisał
+zespół JustRank i działa ona bez tej usługi.
+
+JustRank ma też zdalny serwer MCP, wpisany w oficjalnym rejestrze MCP jako
+[`it.justrank/justrank`](https://registry.modelcontextprotocol.io/v0.1/servers?search=it.justrank/justrank).
+Wymaga konta JustRank ([instrukcja dla Claude Code, Cursor i Codex](https://justrank.it/mcp)):
+
+```bash
+claude mcp add --transport http justrank https://justrank.it/api/mcp --header "Authorization: Bearer YOUR_KEY"
+```
 
 ## Co potrafią skille?
 

@@ -1,8 +1,13 @@
 import json
+import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+import release_notes  # noqa: E402
+
 MANIFESTS = (
     ".claude-plugin/plugin.json",
     "plugin.json",
@@ -33,6 +38,20 @@ class ManifestTest(unittest.TestCase):
     def test_changelog_has_the_version(self):
         changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
         self.assertIn(f"## {load(MANIFESTS[0])['version']}", changelog)
+
+    def test_release_notes_come_from_the_changelog(self):
+        notes = release_notes.notes("v1.1.0", "# Changelog\n\n## 1.1.0\n\n- New.\n\n## 1.0.0\n\n- Old.\n")
+        self.assertEqual(notes, f"- New.\n\n{release_notes.FOOTER}\n")
+        with self.assertRaises(ValueError):
+            release_notes.notes("v2.0.0", "## 1.0.0\n\n- Old.\n")
+
+    def test_readmes_have_the_version_and_the_directory_counts(self):
+        counts = [len(load(f"data/citations/{name}.json")) for name in ("global", "pl")]
+        for name in ("README.md", "README.pl.md"):
+            readme = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn(load(MANIFESTS[0])["version"], readme, name)
+            for count in (sum(counts), *counts):
+                self.assertIn(str(count), readme, name)
 
     def test_homepage_is_the_pack_page(self):
         page = "https://justrank.it/rankmaxxing"
