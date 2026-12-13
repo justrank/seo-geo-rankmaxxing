@@ -35,13 +35,13 @@ wgrywania skilli może użyć plików z [`providers/chatgpt/`](providers/chatgpt
 **Claude Code** (marketplace pluginów):
 
 ```bash
-claude plugin marketplace add justrank/seo-geo-rankmaxxing && claude plugin install rankmaxxing@rankmaxxing
+claude plugin marketplace add justrank/seo-geo-rankmaxxing && claude plugin install rankmaxxing@justrank
 ```
 
 **Codex**:
 
 ```bash
-codex plugin marketplace add justrank/seo-geo-rankmaxxing && codex plugin add rankmaxxing@rankmaxxing
+codex plugin marketplace add justrank/seo-geo-rankmaxxing && codex plugin add rankmaxxing@justrank
 ```
 
 **Cursor**:

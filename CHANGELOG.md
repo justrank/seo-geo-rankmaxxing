@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5
+
+- The plugin marketplace is now named `justrank`, so the install command ends with
+  `rankmaxxing@justrank`. The plugin keeps its name. If you installed an earlier version, run
+  `claude plugin marketplace remove rankmaxxing` (or the Codex equivalent) and install again.
+
 ## 0.1.4
 
 - `SECURITY.md` with the address for vulnerability reports.

@@ -45,7 +45,7 @@ Run against a local checkout, with nothing published.
 | GitHub CLI | `gh skill publish --dry-run` | Passes; warns that the skills have no `license` field |
 | GitHub CLI | `gh skill install . --from-local --all` | All skills installed |
 | Antigravity | `agy plugin install .` | All skills and `data/` installed from the Claude plugin |
-| Codex | `codex plugin marketplace add .`, `codex plugin add rankmaxxing@rankmaxxing` | Installed and enabled |
+| Codex | `codex plugin marketplace add .`, `codex plugin add rankmaxxing@justrank` | Installed and enabled |
 | Grok Build | `grok plugin validate .` | Manifest valid |
 | Claude Code | `claude plugin validate .` | Passes |
 | Antigravity | `agy plugin validate .` | Passes; warns that root `plugin.json` is ignored in favour of `.antigravity-plugin/` |
