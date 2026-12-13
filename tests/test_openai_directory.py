@@ -53,6 +53,8 @@ class OpenAIDirectory(unittest.TestCase):
         interface = manifest["interface"]
         self.assertEqual(manifest["name"], "seo-geo-rankmaxxing")
         self.assertEqual(interface["displayName"], "SEO GEO Rankmaxxing")
+        self.assertEqual(interface["category"], "Developer Tools")
+        self.assertIn("Personal data:", interface["longDescription"])
         for key, limit in (("displayName", 30), ("shortDescription", 30), ("longDescription", 4000)):
             self.assertLessEqual(len(interface[key]), limit, key)
         for key in ("websiteURL", "supportURL", "privacyPolicyURL", "termsOfServiceURL"):
