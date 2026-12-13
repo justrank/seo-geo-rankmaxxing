@@ -1,4 +1,4 @@
-# SEO GEO Rankmaxxing, by JustRank (version 0.1.8)
+# SEO GEO Rankmaxxing, by JustRank (version 0.1.9)
 
 SEO and GEO skills: get your business listed, cited and found by search and AI engines.
 Homepage: https://justrank.it/rankmaxxing

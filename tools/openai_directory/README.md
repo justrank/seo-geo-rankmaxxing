@@ -24,4 +24,13 @@ This variant contains instructions and data only. The agent does the checks with
 when you allow it, runs short snippets taken from the instructions. Keys and tokens: give them to
 the agent only when a step needs one. The skills never look them up on your machine.
 
+## Personal data
+
+- The skills run locally in your agent and send no personal data to JustRank. Some tasks contact
+  other services at your request, for example directory listings you consent to.
+- The optional JustRank MCP server processes JustRank account data (email address, website data,
+  Search Console data) as described in https://justrank.it/privacy-policy. JustRank does not share
+  it with third parties other than the recipients listed in that policy.
+- The plugin has no data practices beyond its main function.
+
 Code: MIT, see `LICENSE.md`. Directory data: CC BY 4.0, see `data/LICENSE.md`.

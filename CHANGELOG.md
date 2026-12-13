@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.9
+
+- `openai-directory/`: the category is now Developer Tools, and the listing and README say what
+  personal data the skills and the optional JustRank MCP server process. The MCP server
+  configuration is unchanged.
+
 ## 0.1.8
 
 - The plugin is now named `seo-geo-rankmaxxing` (shown as SEO GEO Rankmaxxing), so the install

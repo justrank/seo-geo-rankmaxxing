@@ -4,7 +4,7 @@ Rankmaxxing to darmowa paczka sześciu skilli SEO i GEO z otwartym kodem dla age
 Claude Code, Codex, Cursor, Gemini CLI i Antigravity, od zespołu JustRank (by the JustRank team).
 Jej audyt czyta Twoją stronę i daje wynik 0-100 z listą zadań; pozostałe skille naprawiają błędy,
 za Twoją zgodą dodają firmę do darmowych katalogów, pomagają z treściami i śledzą efekty.
-[Strona paczki](https://justrank.it/rankmaxxing). Wersja 0.1.8, aktualizacja 2026-12-13.
+[Strona paczki](https://justrank.it/rankmaxxing). Wersja 0.1.9, aktualizacja 2026-12-13.
 
 [English](README.md)
 
