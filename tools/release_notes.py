@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-FOOTER = "Rankmaxxing, free SEO + GEO skills by the JustRank team: https://justrank.it/rankmaxxing"
+FOOTER = "SEO GEO Rankmaxxing, free skills by the JustRank team: https://justrank.it/rankmaxxing"
 
 
 def notes(version, changelog):

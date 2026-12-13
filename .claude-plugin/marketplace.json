@@ -5,9 +5,12 @@
     "name": "JustRank",
     "url": "https://justrank.it"
   },
+  "renames": {
+    "rankmaxxing": "seo-geo-rankmaxxing"
+  },
   "plugins": [
     {
-      "name": "rankmaxxing",
+      "name": "seo-geo-rankmaxxing",
       "source": "./",
       "homepage": "https://justrank.it/rankmaxxing",
       "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines."

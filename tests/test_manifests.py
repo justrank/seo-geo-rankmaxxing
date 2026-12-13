@@ -33,7 +33,8 @@ class ManifestTest(unittest.TestCase):
         for name in (".claude-plugin/marketplace.json", ".cursor-plugin/marketplace.json"):
             data = load(name)
             self.assertEqual(data["name"], "justrank", name)
-            self.assertEqual(data["plugins"][0]["name"], "rankmaxxing", name)
+            self.assertEqual(data["plugins"][0]["name"], "seo-geo-rankmaxxing", name)
+        self.assertEqual(load(".claude-plugin/marketplace.json")["renames"], {"rankmaxxing": "seo-geo-rankmaxxing"})
 
     def test_changelog_has_the_version(self):
         changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")

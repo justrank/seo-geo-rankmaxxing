@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "rankmaxxing",
+      "name": "seo-geo-rankmaxxing",
       "source": "./",
       "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines."
     }

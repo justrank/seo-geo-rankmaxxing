@@ -1,10 +1,10 @@
-# Rankmaxxing: SEO + GEO skills
+# SEO GEO Rankmaxxing
 
 Rankmaxxing is a free, open source pack of six SEO and GEO skills for AI agents such as Claude Code,
 Codex, Cursor, Gemini CLI and Antigravity, by the JustRank team. Its audit reads your website and
 gives it a 0-100 score with a task list; other skills fix the problems, list your business in free
 directories with your consent, help with content and track results.
-[Pack page](https://justrank.it/rankmaxxing). Version 0.1.7, updated 2026-12-13.
+[Pack page](https://justrank.it/rankmaxxing). Version 0.1.8, updated 2026-12-13.
 
 [Polski](README.pl.md)
 
@@ -106,13 +106,13 @@ without skill upload can use the files in [`providers/chatgpt/`](providers/chatg
 **Claude Code** (plugin marketplace):
 
 ```bash
-claude plugin marketplace add justrank/seo-geo-rankmaxxing && claude plugin install rankmaxxing@justrank
+claude plugin marketplace add justrank/seo-geo-rankmaxxing && claude plugin install seo-geo-rankmaxxing@justrank
 ```
 
 **Codex**:
 
 ```bash
-codex plugin marketplace add justrank/seo-geo-rankmaxxing && codex plugin add rankmaxxing@justrank
+codex plugin marketplace add justrank/seo-geo-rankmaxxing && codex plugin add seo-geo-rankmaxxing@justrank
 ```
 
 **Cursor**:

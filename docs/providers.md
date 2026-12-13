@@ -6,7 +6,7 @@ without conversion. "Free" is the cost of publishing or installing, not of the m
 
 | Provider | Format and public store | Free | Reads skills | To build |
 |---|---|---|---|---|
-| ChatGPT, Codex | Plugin directory (skills, MCP apps). Submit a ZIP at platform.openai.com/plugins | No fee found; identity verification and review | Yes. Skill upload is documented for Business, Enterprise, Healthcare and Edu; personal plans unclear | Nothing for the store: a skills-only ZIP with `.claude-plugin/plugin.json` is accepted. Listing icon: `assets/icon.png`, listing text in root `plugin.json`. `providers/chatgpt/` for plans without upload |
+| ChatGPT, Codex | Plugin directory (skills, MCP apps). Submit a ZIP at platform.openai.com/plugins | No fee found; identity verification and review | Yes. Skill upload is documented for Business, Enterprise, Healthcare and Edu; personal plans unclear | Upload `rankmaxxing-openai.zip` from the release (`openai-directory/`). Skills-only submissions are not accepted (seen 2026-12-13), so the package declares the optional JustRank MCP server. `providers/chatgpt/` for plans without upload |
 | ChatGPT custom GPTs, GPT Store | Retired on 2026-12-11, replaced by plugins | - | - | Nothing |
 | Gemini app | Skills upload (web, Mac). No public gallery. Personal Gems are removed on 2026-12-17 | Yes | Yes | Nothing |
 | Gemini CLI | Extension gallery, indexes public GitHub repositories with the topic `gemini-cli-extension` | Yes | Yes | Done: `gemini-extension.json`; the gallery needs the topic |
@@ -45,7 +45,7 @@ Run against a local checkout, with nothing published.
 | GitHub CLI | `gh skill publish --dry-run` | Passes; warns that the skills have no `license` field |
 | GitHub CLI | `gh skill install . --from-local --all` | All skills installed |
 | Antigravity | `agy plugin install .` | All skills and `data/` installed from the Claude plugin |
-| Codex | `codex plugin marketplace add .`, `codex plugin add rankmaxxing@justrank` | Installed and enabled |
+| Codex | `codex plugin marketplace add .`, `codex plugin add seo-geo-rankmaxxing@justrank` | Installed and enabled |
 | Grok Build | `grok plugin validate .` | Manifest valid |
 | Claude Code | `claude plugin validate .` | Passes |
 | Antigravity | `agy plugin validate .` | Passes; warns that root `plugin.json` is ignored in favour of `.antigravity-plugin/` |

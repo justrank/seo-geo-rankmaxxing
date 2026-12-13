@@ -1,8 +1,8 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
-  "name": "rankmaxxing",
-  "displayName": "Rankmaxxing",
-  "version": "0.1.7",
+  "name": "seo-geo-rankmaxxing",
+  "displayName": "SEO GEO Rankmaxxing",
+  "version": "0.1.8",
   "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
