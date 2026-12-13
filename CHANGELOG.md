@@ -5,6 +5,7 @@
 - `SECURITY.md` with the address for vulnerability reports.
 - GitHub Actions pinned to commit SHAs, with weekly Dependabot updates.
 - Token export examples in the monitor references no longer read as hardcoded secrets to scanners.
+- `gemini extensions install` works again: releases carry a checksum next to `citations.json`.
 
 ## 0.1.3
 
