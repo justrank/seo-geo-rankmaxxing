@@ -6,14 +6,14 @@ without conversion. "Free" is the cost of publishing or installing, not of the m
 
 | Provider | Format and public store | Free | Reads skills | To build |
 |---|---|---|---|---|
-| ChatGPT, Codex | Plugin directory (skills, MCP apps). Submit a ZIP at platform.openai.com/plugins | No fee found; identity verification and review | Yes. Skill upload is documented for Business, Enterprise, Healthcare and Edu; personal plans unclear | Nothing for the store: a skills-only ZIP with `.claude-plugin/plugin.json` is accepted. Listing needs an icon. `providers/chatgpt/` for plans without upload |
+| ChatGPT, Codex | Plugin directory (skills, MCP apps). Submit a ZIP at platform.openai.com/plugins | No fee found; identity verification and review | Yes. Skill upload is documented for Business, Enterprise, Healthcare and Edu; personal plans unclear | Nothing for the store: a skills-only ZIP with `.claude-plugin/plugin.json` is accepted. Listing icon: `assets/icon.png`, listing text in root `plugin.json`. `providers/chatgpt/` for plans without upload |
 | ChatGPT custom GPTs, GPT Store | Retired on 2026-12-11, replaced by plugins | - | - | Nothing |
 | Gemini app | Skills upload (web, Mac). No public gallery. Personal Gems are removed on 2026-12-17 | Yes | Yes | Nothing |
-| Gemini CLI | Extension gallery, indexes public GitHub repositories with the topic `gemini-cli-extension` | Yes | Yes | `gemini-extension.json` in the repository root |
-| Antigravity (successor of Gemini CLI for individuals) | Plugins from a Git URL, curated marketplace | Yes | Yes | Nothing to install: the Claude plugin is converted. Root `plugin.json` for a marketplace listing |
+| Gemini CLI | Extension gallery, indexes public GitHub repositories with the topic `gemini-cli-extension` | Yes | Yes | Done: `gemini-extension.json`; the gallery needs the topic |
+| Antigravity (successor of Gemini CLI for individuals) | Plugins from a Git URL, curated marketplace | Yes | Yes | Nothing to install: the Claude plugin is converted. Listing manifest: `.antigravity-plugin/plugin.json` |
 | Microsoft 365 Copilot, Copilot Studio | Skill upload in Copilot Studio (preview). Public plugins through Microsoft Marketplace | No fee found; verified publisher in Partner Center | Yes | Plugin package for Marketplace; nothing for upload |
 | GitHub Copilot | No own store for skills. `gh skill install OWNER/REPO SKILL` (preview) | Yes | Yes | Nothing |
-| Cursor, renamed Grok Build on 2026-11-30 | Marketplace at cursor.com/marketplace/publish, manual review, open source only | Yes | Yes | Root `plugin.json` or `.cursor-plugin/plugin.json` |
+| Cursor, renamed Grok Build on 2026-11-30 | Marketplace at cursor.com/marketplace/publish, manual review, open source only | Yes | Yes | Done: `.cursor-plugin/`; submit in the form |
 | Grok Build (terminal) | github.com/xai-org/plugin-marketplace: pull request with a pinned commit | Yes | Yes, also Claude Code marketplaces | Catalog entry in that repository |
 | Grok app | Skill upload not documented | - | Not confirmed | Nothing; `providers/chatgpt/` files work as project files |
 | Windsurf (now Devin Desktop) | No store found | Yes | Yes | Nothing |
@@ -32,7 +32,7 @@ without conversion. "Free" is the cost of publishing or installing, not of the m
   separate GPT or Gem version.
 - The one generated package is `providers/chatgpt/` (`python3 tools/build_providers.py`), for chats
   that accept only instructions and files.
-- Every public store or Git based install needs the repository to be public.
+- The repository is public, so Git based installs work for everyone.
 - Uploading `business-citations` alone needs a copy of `data/` inside its folder in the ZIP. The
   whole pack already contains it.
 
@@ -47,6 +47,10 @@ Run against a local checkout, with nothing published.
 | Antigravity | `agy plugin install .` | All skills and `data/` installed from the Claude plugin |
 | Codex | `codex plugin marketplace add .`, `codex plugin add rankmaxxing@rankmaxxing` | Installed and enabled |
 | Grok Build | `grok plugin validate .` | Manifest valid |
+| Claude Code | `claude plugin validate .` | Passes |
+| Antigravity | `agy plugin validate .` | Passes; warns that root `plugin.json` is ignored in favour of `.antigravity-plugin/` |
+| Cursor | `validate-template.mjs` from github.com/cursor/plugin-template | Passes |
+| Gemini CLI | `gemini extensions validate .` | Passes |
 
 The `providers/chatgpt/` package has not been tried in ChatGPT.
 

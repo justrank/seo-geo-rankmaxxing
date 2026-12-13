@@ -1,6 +1,6 @@
 {
   "name": "rankmaxxing",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines.",
   "author": {
     "name": "JustRank",
@@ -8,5 +8,15 @@
   },
   "homepage": "https://justrank.it",
   "repository": "https://github.com/justrank/seo-geo-rankmaxxing",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "geo",
+    "ai-search",
+    "local-seo",
+    "schema-org",
+    "llms-txt",
+    "citations",
+    "agent-skills"
+  ]
 }

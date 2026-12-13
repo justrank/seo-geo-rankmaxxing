@@ -24,9 +24,6 @@ session continues where the last one stopped. No skill promises rankings or cita
 
 ## Install
 
-The repository is private for now. The commands below work for everyone once it is public, and
-today only with Git access to it.
-
 **Claude Code** (plugin marketplace):
 
 ```bash

@@ -1,0 +1,16 @@
+{
+  "name": "rankmaxxing",
+  "owner": {
+    "name": "JustRank"
+  },
+  "metadata": {
+    "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines."
+  },
+  "plugins": [
+    {
+      "name": "rankmaxxing",
+      "source": "./",
+      "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines."
+    }
+  ]
+}

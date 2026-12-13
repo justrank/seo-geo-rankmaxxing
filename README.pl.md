@@ -24,9 +24,6 @@ zaczyna tam, gdzie skończyła poprzednia. Żaden skill nie obiecuje pozycji ani
 
 ## Instalacja
 
-Repozytorium jest na razie prywatne. Poniższe polecenia zadziałają u każdego, gdy będzie publiczne,
-a dziś tylko z dostępem Git do niego.
-
 **Claude Code** (marketplace pluginów):
 
 ```bash
