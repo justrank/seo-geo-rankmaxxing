@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.6
+
+- `claude-directory/`: a variant of the plugin with instructions and data only, no executable
+  files, for submission to the Claude plugin directory. Built from `skills/` by
+  `tools/build_claude_directory.py`.
+
 ## 0.1.5
 
 - The plugin marketplace is now named `justrank`, so the install command ends with
