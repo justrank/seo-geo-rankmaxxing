@@ -60,6 +60,7 @@ Use a plain hyphen; long dashes fail the check.
 ## Releases
 
 Set the version in `.claude-plugin/plugin.json`, add it to `CHANGELOG.md`, rebuild `providers/`,
-then push the tag `v<version>`. The release workflow attaches `citations.json`.
+update the version and date at the top of both READMEs, then push the tag `v<version>`.
+The release workflow attaches `citations.json` and takes the release notes from `CHANGELOG.md`.
 
 By contributing you agree that code is released under MIT and data under CC BY 4.0.

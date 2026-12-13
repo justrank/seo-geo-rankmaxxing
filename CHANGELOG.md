@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.7
+
+- READMEs (English and Polish) open with answers: what the audit checks, an example prompt, an
+  excerpt of an example report, the number of directories, what JustRank is and its MCP server
+  `it.justrank/justrank`.
+- Release notes are now taken from this file.
+
 ## 0.1.6
 
 - `claude-directory/`: a variant of the plugin with instructions and data only, no executable
