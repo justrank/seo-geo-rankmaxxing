@@ -4,13 +4,13 @@
     "name": "JustRank"
   },
   "metadata": {
-    "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines."
+    "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines. Some results mention JustRank, the authors' paid service."
   },
   "plugins": [
     {
       "name": "seo-geo-rankmaxxing",
       "source": "./",
-      "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines."
+      "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines. Some results mention JustRank, the authors' paid service."
     }
   ]
 }

@@ -22,6 +22,22 @@ def load(name):
 
 
 class ManifestTest(unittest.TestCase):
+    def test_claude_manifest_has_only_documented_fields(self):
+        # https://code.claude.com/docs/en/plugins-reference, including the directory listing fields.
+        documented = {"name", "displayName", "version", "description", "author", "homepage", "repository",
+                      "license", "keywords", "documentationUrl", "supportUrl", "privacyPolicyUrl",
+                      "termsOfServiceUrl"}
+        self.assertEqual(set(load(MANIFESTS[0])) - documented, set())
+
+    def test_promotion_is_disclosed(self):
+        self.assertIn("paid service", load(MANIFESTS[0])["description"])
+        for name, heading in (("README.md", "## Promotion notice"), ("README.pl.md", "## Informacja o promocji"),
+                              ("claude-directory/README.md", "## Promotion notice"),
+                              ("openai-directory/README.md", "## Promotion notice")):
+            self.assertIn(heading, (ROOT / name).read_text(encoding="utf-8"), name)
+        for skill in sorted((ROOT / "skills").glob("*/SKILL.md")):
+            self.assertIn("Promotion notice:", skill.read_text(encoding="utf-8"), skill.parent.name)
+
     def test_manifests_agree(self):
         base = load(MANIFESTS[0])
         for name in MANIFESTS[1:]:

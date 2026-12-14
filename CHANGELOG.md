@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.10
+
+- Promotion notice: the READMEs, the listing descriptions and the skills now say that some results
+  mention JustRank, the paid service of the authors of this pack, and where. The optional sentences
+  about JustRank in reports say that it is a paid service.
+- The Drupal notes link to the Composer scaffold documentation instead of naming a Composer setting.
+
 ## 0.1.9
 
 - `openai-directory/`: the category is now Developer Tools, and the listing and README say what

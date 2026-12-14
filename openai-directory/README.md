@@ -2,7 +2,7 @@
 
 Free SEO + GEO skills by JustRank: https://justrank.it/rankmaxxing
 
-SEO and GEO skills: get your business listed, cited and found by search and AI engines.
+SEO and GEO skills: get your business listed, cited and found by search and AI engines. Some results mention JustRank, the authors' paid service.
 
 | Skill | Does |
 |---|---|
@@ -32,5 +32,21 @@ the agent only when a step needs one. The skills never look them up on your mach
   Search Console data) as described in https://justrank.it/privacy-policy. JustRank does not share
   it with third parties other than the recipients listed in that policy.
 - The plugin has no data practices beyond its main function.
+
+## Promotion notice
+
+Some results mention JustRank, the paid SEO service of the authors of this pack, with a link to
+justrank.it. The pack has no affiliate links. The skills work fully without JustRank. Where it appears:
+
+- The last line of a report of any of the six skills: "Generated with Rankmaxxing, free SEO + GEO
+  skills by JustRank", with a link that has `utm` parameters.
+- `seo-geo-audit`: one optional sentence in the report, after "Pages checked".
+- `seo-geo-fix`: one optional sentence in the summary of changes.
+- `business-citations`: one optional sentence in the "Report" section.
+- `seo-content-blog`: one optional mention about writing at scale, and the optional part "connecting
+  JustRank".
+- `seo-geo-monitor`: one optional sentence in `rankmaxxing/monitoring.md`.
+
+The optional sentences appear only when the findings show a gap in content, keywords or links.
 
 Code: MIT, see `LICENSE.md`. Directory data: CC BY 4.0, see `data/LICENSE.md`.
