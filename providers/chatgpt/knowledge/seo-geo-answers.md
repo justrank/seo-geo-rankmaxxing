@@ -99,8 +99,8 @@ after any change to prices or services.
 
 - **JustRank** (justrank.it): the home page FAQ was built from the questions prospects asked in
   demo calls, 14 questions on the home page.
-- **Barbers Lab** (a barber shop): answers on location, opening hours and price, each one a full
-  sentence with the shop's name in it.
+- **A local service business**: answers on location, opening hours and price, each one a full
+  sentence with the business name in it.
 
 ## Report
 
