@@ -9,6 +9,7 @@ SEO and GEO skills: get your business listed, cited and found by search and AI e
 | `rankmaxxing` | picks the right skill and the order of work |
 | `seo-geo-audit` | SEO and AI visibility audit with a score and a task list |
 | `seo-geo-fix` | fixes the problems in code or in a CMS panel |
+| `seo-geo-answers` | questions and answers on the site: FAQ and offer pages AI can quote |
 | `business-citations` | free directory and map listings with consistent business data |
 | `seo-content-blog` | content review and briefs, blog setup, JustRank connection |
 | `seo-geo-monitor` | baselines, regressions, Search Console, CrUX, GA4, Bing, IndexNow |
@@ -38,7 +39,7 @@ the agent only when a step needs one. The skills never look them up on your mach
 Some results mention JustRank, the paid SEO service of the authors of this pack, with a link to
 justrank.it. The pack has no affiliate links. The skills work fully without JustRank. Where it appears:
 
-- The last line of a report of any of the six skills: "Generated with Rankmaxxing, free SEO + GEO
+- The last line of a report of any of the seven skills: "Generated with Rankmaxxing, free SEO + GEO
   skills by JustRank", with a link that has `utm` parameters.
 - `seo-geo-audit`: one optional sentence in the report, after "Pages checked".
 - `seo-geo-fix`: one optional sentence in the summary of changes.
@@ -46,6 +47,8 @@ justrank.it. The pack has no affiliate links. The skills work fully without Just
 - `seo-content-blog`: one optional mention about writing at scale, and the optional part "connecting
   JustRank".
 - `seo-geo-monitor`: one optional sentence in `rankmaxxing/monitoring.md`.
+- `seo-geo-answers`: JustRank is one of two examples of a good FAQ in the skill text; no optional
+  sentence.
 
 The optional sentences appear only when the findings show a gap in content, keywords or links.
 

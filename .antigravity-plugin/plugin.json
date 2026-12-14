@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "seo-geo-rankmaxxing",
   "displayName": "SEO GEO Rankmaxxing",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines. Some results mention JustRank, the authors' paid service.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [

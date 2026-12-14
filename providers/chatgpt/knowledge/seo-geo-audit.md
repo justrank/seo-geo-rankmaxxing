@@ -75,7 +75,10 @@ They need only Python 3 and sit in `scripts/` next to this file. Run them by ful
 Set `fixed_by` on each task:
 
 - `seo-geo-fix`: code, templates, tags, robots, sitemap, structured data
-- `business-citations`: directory listings and name, address, phone consistency
+- `seo-geo-answers`: few or vague answers to customer questions, a missing FAQ, answers on offer
+  and pricing pages
+- `business-citations`: directory listings and name, address, phone consistency, profiles to list
+  in `sameAs`
 - `seo-content-blog`: missing or weak articles
 - `seo-geo-monitor`: tracking positions and AI mentions over time
 - `owner`: hosting, CDN or WAF panels, business decisions, the business profile
@@ -245,7 +248,19 @@ site, not this page.
 ## Entity
 
 - One consistent company name, address and phone across the home page, footer, contact page,
-  structured data and public profiles.
+  structured data and public profiles. The brand is written the same way everywhere (no mix of
+  "Studio Nova", "Nova Studio" and "studionova").
+- The home page has an `Organization` (or `LocalBusiness`) block with `name`, `url` and `logo`
+  (an image that loads), and `sameAs` listing the business's own real profiles: LinkedIn,
+  YouTube, social accounts, review profiles and directory listings. A missing or empty `sameAs` is
+  partial; links to profiles of another business are a fail.
+- When other companies share the name (search the name and look at the first results), the block
+  has a `disambiguatingDescription`: one sentence on what this business does and where, which a
+  namesake could not claim.
+- The home page title starts with the brand name, or puts it first after a short main phrase
+  ("Studio Nova - barber in Kraków"), not only at the very end of a long title.
+- The `description` in the structured data agrees with what the home and about pages say: the same
+  offer, place and type of business, no claims the page does not make.
 - A contact page with a real way to reach a person; an about page saying who runs the business.
 - Articles name an author (a person, or the organisation where that is honest) and, for advice that
   can affect money or health, say why the author can be trusted.
@@ -266,6 +281,22 @@ Read the pages; scripts cannot judge this.
 - Claims that are not the company's own knowledge link to a source.
 - An author or responsible organisation and the publish and update dates are visible.
 - Comparisons and steps use tables and lists.
+
+## Answers on the site
+
+Check the home page and the main offer, service and pricing pages for direct answers to the
+questions customers ask before they buy: where, when or how soon, price from, who it is for, how it
+differs, how to start, guarantee or returns.
+
+- pass: a visible FAQ or answer sections cover most of these, each answer states the fact in its
+  first sentence, readable in the HTML without JavaScript, and any FAQPage block matches the
+  visible questions.
+- partial: some answers exist, but price, place or how to start is missing, or answers are vague
+  ("contact us for details") or loaded only by JavaScript.
+- fail: no questions and answers anywhere among the checked pages, or FAQPage structured data for
+  questions that are not visible.
+
+A partial or fail is a task with `fixed_by: seo-geo-answers`: "Few answers on the site".
 
 ## Search intent
 
@@ -453,7 +484,20 @@ Remove the conditional rows that do not apply.
 | 1 | P1 | | | seo-geo-fix |
 
 P1: blocks indexing, crawling or reading of the content. P2: clearly limits results. P3: polish.
-`fixed_by`: `seo-geo-fix`, `business-citations`, `seo-content-blog`, `seo-geo-monitor` or `owner`.
+`fixed_by`: `seo-geo-fix`, `seo-geo-answers`, `business-citations`, `seo-content-blog`,
+`seo-geo-monitor` or `owner`.
+
+## Recommendation: mentions outside the site
+
+{Keep this section in a full site audit, adapted to the category; it is advice, not a task with a
+score. AI assistants build answers from sources they cite: discussions such as Reddit and forums,
+YouTube videos, "best of" roundups, comparison articles, trade media and review sites. In an Ahrefs
+study of 75,000 brands, web mentions of a brand correlated with its visibility in Google's AI
+Overviews at about 0.66 to 0.74, against about 0.22 for backlinks; that is a correlation, not
+proof of cause. Name two or three places to check for this category (ask AI assistants and search
+the questions customers ask, note the sources they cite and which name competitors but not this
+business). Ethics: real answers as a named representative, facts for roundup authors, real
+reviews; never bought placements disguised as opinion, fake reviews or spam.}
 
 ## Not checked
 
