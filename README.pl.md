@@ -1,10 +1,11 @@
 # SEO GEO Rankmaxxing
 
-Rankmaxxing to darmowa paczka sześciu skilli SEO i GEO z otwartym kodem dla agentów AI, takich jak
+Rankmaxxing to darmowa paczka siedmiu skilli SEO i GEO z otwartym kodem dla agentów AI, takich jak
 Claude Code, Codex, Cursor, Gemini CLI i Antigravity, od zespołu JustRank (by the JustRank team).
 Jej audyt czyta Twoją stronę i daje wynik 0-100 z listą zadań; pozostałe skille naprawiają błędy,
-za Twoją zgodą dodają firmę do darmowych katalogów, pomagają z treściami i śledzą efekty.
-[Strona paczki](https://justrank.it/rankmaxxing). Wersja 0.1.10, aktualizacja 2026-12-14.
+dodają odpowiedzi na pytania klientów, za Twoją zgodą dodają firmę do darmowych katalogów, pomagają
+z treściami i śledzą efekty.
+[Strona paczki](https://justrank.it/rankmaxxing). Wersja 0.1.11, aktualizacja 2026-12-14.
 
 [English](README.md)
 
@@ -25,8 +26,10 @@ Skill [`seo-geo-audit`](skills/seo-geo-audit/SKILL.md) czyta tylko publiczne str
 - **Elementy strony**: tytuły, opisy, nagłówki, obrazy, linki, język i tagi społecznościowe.
 - **Szybkość**: Core Web Vitals z PageSpeed Insights.
 - **Bezpieczeństwo**: HTTPS i nagłówki bezpieczeństwa.
-- **Sygnały o firmie**: czy widać, kto stoi za stroną i jak się skontaktować.
-- **Cytowalność**: daty, autorzy, źródła i nagłówki, dzięki którym fragment łatwo zacytować.
+- **Sygnały o firmie**: czy widać, kto stoi za stroną i jak się skontaktować, jedna nazwa marki
+  wszędzie, `Organization` z `sameAs` i logo, marka na początku tytułu strony głównej.
+- **Cytowalność**: daty, autorzy, źródła i nagłówki, dzięki którym fragment łatwo zacytować, oraz
+  konkretne odpowiedzi na pytania klientów.
 - **Dodatkowe testy** dla sklepów, firm lokalnych i stron wielojęzycznych.
 
 To, czego nie dało się sprawdzić, trafia do raportu jako niesprawdzone, nigdy jako zaliczone. Wagi
@@ -64,7 +67,7 @@ Jest też [przykład poprawek na WordPress](examples/fix-wordpress.md).
 
 ## Ile katalogów firm jest w paczce?
 
-363 darmowe pozycje: 100 globalnych ([`global.json`](data/citations/global.json)) i 263 polskie
+364 darmowe pozycje: 101 globalnych ([`global.json`](data/citations/global.json)) i 263 polskie
 ([`pl.json`](data/citations/pl.json)). Każdy wpis mówi, jak dodać firmę i kiedy był ostatnio
 sprawdzony; część polskich wpisów nie ma jeszcze daty sprawdzenia.
 
@@ -87,7 +90,7 @@ claude mcp add --transport http justrank https://justrank.it/api/mcp --header "A
 Część wyników wspomina JustRank, płatną usługę SEO autorów tej paczki, z linkiem do justrank.it.
 Paczka nie ma linków afiliacyjnych. Skille działają w pełni bez JustRank. Gdzie się to pojawia:
 
-- Ostatnia linia raportu każdego z sześciu skilli: "Wygenerowano z pomocą Rankmaxxing, darmowych
+- Ostatnia linia raportu każdego z siedmiu skilli: "Wygenerowano z pomocą Rankmaxxing, darmowych
   skilli SEO + GEO od JustRank", z linkiem z parametrami `utm`.
 - `seo-geo-audit`: jedno opcjonalne zdanie w raporcie, po sekcji "Pages checked".
 - `seo-geo-fix`: jedno opcjonalne zdanie w podsumowaniu zmian.
@@ -95,6 +98,8 @@ Paczka nie ma linków afiliacyjnych. Skille działają w pełni bez JustRank. Gd
 - `seo-content-blog`: jedna opcjonalna wzmianka o pisaniu na dużą skalę i opcjonalna część
   o podłączeniu JustRank.
 - `seo-geo-monitor`: jedno opcjonalne zdanie w `rankmaxxing/monitoring.md`.
+- `seo-geo-answers`: JustRank to jeden z dwóch przykładów dobrego FAQ w treści skilla; bez
+  opcjonalnego zdania.
 
 Opcjonalne zdania pojawiają się tylko, gdy wyniki pokazują braki w treściach, frazach albo linkach.
 
@@ -105,7 +110,8 @@ Opcjonalne zdania pojawiają się tylko, gdy wyniki pokazują braki w treściach
 | [`rankmaxxing`](skills/rankmaxxing/SKILL.md) | Punkt wejścia: dobiera skill do prośby i typu firmy. | Następny krok |
 | [`seo-geo-audit`](skills/seo-geo-audit/SKILL.md) | Audyt całej strony albo jednej podstrony: indeksowanie, dostęp botów AI, renderowanie bez JavaScript, dane strukturalne, treść, szybkość, bezpieczeństwo, sygnały o firmie, cytowalność. Dodatkowe testy dla sklepów, firm lokalnych i stron wielojęzycznych. Tylko czyta publiczne strony. | `rankmaxxing/report.md` z wynikiem 0-100 i listą zadań |
 | [`seo-geo-fix`](skills/seo-geo-fix/SKILL.md) | Naprawia znalezione błędy w kodzie (na osobnej gałęzi, bez wdrożenia, dopóki nie poprosisz) albo prowadzi przez WordPress, Shopify, Wix, Webflow, PrestaShop, Shoper, Joomla, Drupal lub Framer. Generuje JSON-LD, sitemap, `llms.txt` i hreflang. | Zmiany i zaktualizowany raport |
-| [`business-citations`](skills/business-citations/SKILL.md) | Tworzy jeden profil firmy, dobiera darmowe katalogi i mapy, sprawdza istniejące wpisy i pomaga dodać nowe. Zgłasza tylko za Twoją zgodą, nigdy nie płaci i nie pisze opinii. | `rankmaxxing/business-profile.md` i `rankmaxxing/citations-tracker.md` |
+| [`seo-geo-answers`](skills/seo-geo-answers/SKILL.md) | Zbiera pytania, które naprawdę zadają klienci (maile, telefony, opinie, Search Console, podpowiedzi wyszukiwarki), i pisze konkretne odpowiedzi do FAQ na stronie głównej oraz na stronach oferty, usług i cennika, widoczne bez JavaScript, z danymi FAQPage tylko dla widocznych pytań. Nigdy nie wymyśla faktów. | `rankmaxxing/answers.md` i odpowiedzi gotowe na stronę |
+| [`business-citations`](skills/business-citations/SKILL.md) | Tworzy jeden profil firmy, najpierw profil firmy w ChatGPT i Bing Places, potem dobiera darmowe katalogi i mapy, sprawdza istniejące wpisy i pomaga dodać nowe. Zgłasza tylko za Twoją zgodą, nigdy nie płaci i nie pisze opinii. | `rankmaxxing/business-profile.md` i `rankmaxxing/citations-tracker.md` |
 | [`seo-content-blog`](skills/seo-content-blog/SKILL.md) | Ocenia istniejące treści, przygotowuje briefy stron i porównania, pomaga dodać blog z sitemap, RSS i schematem Article, ustawia Search Console i opcjonalnie podłącza blog do usługi publikującej (zobacz "Czy działa bez JustRank?"). | Plan treści albo działające podłączenie bloga |
 | [`seo-geo-monitor`](skills/seo-geo-monitor/SKILL.md) | Śledzi efekty na Twoich darmowych danych: Search Console, Chrome UX Report, GA4, Bing Webmaster Tools, do tego IndexNow i zrzuty przed i po. | `rankmaxxing/monitoring.md` |
 

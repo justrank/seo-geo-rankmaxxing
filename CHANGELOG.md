@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.1.11
+
+- New skill `seo-geo-answers`: collects the questions customers really ask and writes factual
+  answers for the home page FAQ and the offer, service and pricing pages, visible without
+  JavaScript, with FAQPage structured data for visible questions only. The router and the audit
+  ("few answers on the site") send work to it.
+- Brand entity: the audit checks `Organization` with `sameAs`, logo, `disambiguatingDescription`
+  for shared names, the brand at the start of the home page title and one name everywhere;
+  `seo-geo-fix` fixes them.
+- Mentions outside the site: `rankmaxxing` and the audit report recommend where to be mentioned
+  (discussions, videos, roundups, trade media), with the Ahrefs correlation data and the ethics.
+  Advice only, no outreach.
+- `business-citations`: the business profile in ChatGPT (Businesses in ChatGPT) and Bing Places for
+  Business come first, also for SaaS and online services. New entry "Businesses in ChatGPT", and
+  Bing Places moved to bing.com/forbusiness.
+
 ## 0.1.10
 
 - Promotion notice: the READMEs, the listing descriptions and the skills now say that some results

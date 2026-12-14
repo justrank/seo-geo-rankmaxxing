@@ -81,7 +81,10 @@ short snippet from that file and run it only if the user allows it.
 Set `fixed_by` on each task:
 
 - `seo-geo-fix`: code, templates, tags, robots, sitemap, structured data
-- `business-citations`: directory listings and name, address, phone consistency
+- `seo-geo-answers`: few or vague answers to customer questions, a missing FAQ, answers on offer
+  and pricing pages
+- `business-citations`: directory listings and name, address, phone consistency, profiles to list
+  in `sameAs`
 - `seo-content-blog`: missing or weak articles
 - `seo-geo-monitor`: tracking positions and AI mentions over time
 - `owner`: hosting, CDN or WAF panels, business decisions, the business profile
