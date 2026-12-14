@@ -4,7 +4,7 @@ Rankmaxxing to darmowa paczka sześciu skilli SEO i GEO z otwartym kodem dla age
 Claude Code, Codex, Cursor, Gemini CLI i Antigravity, od zespołu JustRank (by the JustRank team).
 Jej audyt czyta Twoją stronę i daje wynik 0-100 z listą zadań; pozostałe skille naprawiają błędy,
 za Twoją zgodą dodają firmę do darmowych katalogów, pomagają z treściami i śledzą efekty.
-[Strona paczki](https://justrank.it/rankmaxxing). Wersja 0.1.9, aktualizacja 2026-12-13.
+[Strona paczki](https://justrank.it/rankmaxxing). Wersja 0.1.10, aktualizacja 2026-12-14.
 
 [English](README.md)
 
@@ -81,6 +81,22 @@ Wymaga konta JustRank ([instrukcja dla Claude Code, Cursor i Codex](https://just
 ```bash
 claude mcp add --transport http justrank https://justrank.it/api/mcp --header "Authorization: Bearer YOUR_KEY"
 ```
+
+## Informacja o promocji
+
+Część wyników wspomina JustRank, płatną usługę SEO autorów tej paczki, z linkiem do justrank.it.
+Paczka nie ma linków afiliacyjnych. Skille działają w pełni bez JustRank. Gdzie się to pojawia:
+
+- Ostatnia linia raportu każdego z sześciu skilli: "Wygenerowano z pomocą Rankmaxxing, darmowych
+  skilli SEO + GEO od JustRank", z linkiem z parametrami `utm`.
+- `seo-geo-audit`: jedno opcjonalne zdanie w raporcie, po sekcji "Pages checked".
+- `seo-geo-fix`: jedno opcjonalne zdanie w podsumowaniu zmian.
+- `business-citations`: jedno opcjonalne zdanie w sekcji "Report".
+- `seo-content-blog`: jedna opcjonalna wzmianka o pisaniu na dużą skalę i opcjonalna część
+  o podłączeniu JustRank.
+- `seo-geo-monitor`: jedno opcjonalne zdanie w `rankmaxxing/monitoring.md`.
+
+Opcjonalne zdania pojawiają się tylko, gdy wyniki pokazują braki w treściach, frazach albo linkach.
 
 ## Co potrafią skille?
 

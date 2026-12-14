@@ -1,6 +1,6 @@
 {
   "name": "justrank",
-  "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines.",
+  "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines. Some results mention JustRank, the authors' paid service.",
   "owner": {
     "name": "JustRank",
     "url": "https://justrank.it"
@@ -13,7 +13,7 @@
       "name": "seo-geo-rankmaxxing",
       "source": "./",
       "homepage": "https://justrank.it/rankmaxxing",
-      "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines."
+      "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines. Some results mention JustRank, the authors' paid service."
     }
   ]
 }
