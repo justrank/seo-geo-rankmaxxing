@@ -29,6 +29,10 @@ def manifest(root=ROOT):
     data = json.loads((root / "plugin.json").read_text(encoding="utf-8"))
     listing = json.loads((root / EXTRA / "listing.json").read_text(encoding="utf-8"))
     data.pop("$schema")
+    # OpenAI validation refuses the promotion note and needs its own upload version.
+    for key in ("version", "description"):
+        if key in listing:
+            data[key] = listing[key]
     openai = data.pop("extensions")["com.openai"]
     openai["interface"].update(listing["interface"])
     openai["review"] = listing["review"]
