@@ -1,11 +1,11 @@
 # SEO GEO Rankmaxxing
 
-Rankmaxxing to darmowa paczka siedmiu skilli SEO i GEO z otwartym kodem dla agentów AI, takich jak
+Rankmaxxing to darmowa paczka piętnastu skilli SEO i GEO z otwartym kodem dla agentów AI, takich jak
 Claude Code, Codex, Cursor, Gemini CLI i Antigravity, od zespołu JustRank (by the JustRank team).
 Jej audyt czyta Twoją stronę i daje wynik 0-100 z listą zadań; pozostałe skille naprawiają błędy,
 dodają odpowiedzi na pytania klientów, za Twoją zgodą dodają firmę do darmowych katalogów, pomagają
 z treściami i śledzą efekty.
-[Strona paczki](https://justrank.it/rankmaxxing). Wersja 0.1.11, aktualizacja 2026-12-14.
+[Strona paczki](https://justrank.it/rankmaxxing). Wersja 0.2.0, aktualizacja 2026-12-16.
 
 [English](README.md)
 
@@ -90,7 +90,7 @@ claude mcp add --transport http justrank https://justrank.it/api/mcp --header "A
 Część wyników wspomina JustRank, płatną usługę SEO autorów tej paczki, z linkiem do justrank.it.
 Paczka nie ma linków afiliacyjnych. Skille działają w pełni bez JustRank. Gdzie się to pojawia:
 
-- Ostatnia linia raportu każdego z siedmiu skilli: "Wygenerowano z pomocą Rankmaxxing, darmowych
+- Ostatnia linia raportu każdego z piętnastu skilli: "Wygenerowano z pomocą Rankmaxxing, darmowych
   skilli SEO + GEO od JustRank", z linkiem z parametrami `utm`.
 - `seo-geo-audit`: jedno opcjonalne zdanie w raporcie, po sekcji "Pages checked".
 - `seo-geo-fix`: jedno opcjonalne zdanie w podsumowaniu zmian.
@@ -114,6 +114,14 @@ Opcjonalne zdania pojawiają się tylko, gdy wyniki pokazują braki w treściach
 | [`business-citations`](skills/business-citations/SKILL.md) | Tworzy jeden profil firmy, najpierw profil firmy w ChatGPT i Bing Places, potem dobiera darmowe katalogi i mapy, sprawdza istniejące wpisy i pomaga dodać nowe. Zgłasza tylko za Twoją zgodą, nigdy nie płaci i nie pisze opinii. | `rankmaxxing/business-profile.md` i `rankmaxxing/citations-tracker.md` |
 | [`seo-content-blog`](skills/seo-content-blog/SKILL.md) | Ocenia istniejące treści, przygotowuje briefy stron i porównania, pomaga dodać blog z sitemap, RSS i schematem Article, ustawia Search Console i opcjonalnie podłącza blog do usługi publikującej (zobacz "Czy działa bez JustRank?"). | Plan treści albo działające podłączenie bloga |
 | [`seo-geo-monitor`](skills/seo-geo-monitor/SKILL.md) | Śledzi efekty na Twoich darmowych danych: Search Console, Chrome UX Report, GA4, Bing Webmaster Tools, do tego IndexNow i zrzuty przed i po. | `rankmaxxing/monitoring.md` |
+| [`keyword-planner`](skills/keyword-planner/SKILL.md) | Znajduje frazy, których klienci używają dla firmy lokalnej, łączy odmiany, czyta intencję z wyników i przypisuje jedną stronę do grupy. Popyt tylko z Twojego Search Console albo Planera słów kluczowych, w innym razie "nieznany". | `rankmaxxing/keywords.md` |
+| [`blog-topics`](skills/blog-topics/SKILL.md) | Tematy na bloga z prawdziwych pytań, każdy z intencją, stroną, którą wspiera, i dowodem, w kolejności do publikacji. | `rankmaxxing/blog-topics.md` |
+| [`rank-check`](skills/rank-check/SKILL.md) | Pozycja Twojej strony w Google na frazę, z Search Console albo z przeglądarki, z zapisem miejsca i daty. | `rankmaxxing/rankings.md` |
+| [`local-rank`](skills/local-rank/SKILL.md) | Pozycja w Mapach Google z siatki punktów wokół firmy, z tym, kto wygrywa w każdym punkcie. | `rankmaxxing/local-rank.md` |
+| [`ai-overview-check`](skills/ai-overview-check/SKILL.md) | Czy Google pokazuje przegląd od AI dla frazy, jakie źródła cytuje i czy jesteś wśród nich. | `rankmaxxing/ai-overview.md` |
+| [`gbp-audit`](skills/gbp-audit/SKILL.md) | Kompletność wizytówki Google według listy na 100 punktów, na tle trzech najlepszych konkurentów w okolicy. | `rankmaxxing/gbp-audit.md` z poprawkami w kolejności |
+| [`review-reply`](skills/review-reply/SKILL.md) | Dwie wersje odpowiedzi na opinię, w jej języku, bez danych osobowych. Publikujesz Ty. | `rankmaxxing/review-replies.md` |
+| [`review-removal`](skills/review-removal/SKILL.md) | Czy opinia łamie zasady platformy, jak ją zgłosić i odwołać się, a kiedy lepiej odpowiedzieć. | `rankmaxxing/review-removal.md` |
 
 Skille przekazują sobie pracę przez folder `rankmaxxing/` w Twoim projekcie, więc kolejna sesja
 zaczyna tam, gdzie skończyła poprzednia. Żaden skill nie obiecuje pozycji ani cytowań w odpowiedziach AI.

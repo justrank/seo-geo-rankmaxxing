@@ -48,6 +48,14 @@ class CheckTest(unittest.TestCase):
         errors = check.check_forbidden(path, ["secretco"])
         self.assertEqual(len(errors), 1)
 
+    def test_builtin_terms_always_checked(self):
+        builtin = check.BUILTIN_TERMS[0]
+        path = self.write("a.md", f"Data from {builtin.upper()} API.\n")
+        for env_value in ("", "secretco\n", builtin + "\n"):
+            terms = check.forbidden_terms(env_value)
+            self.assertEqual(terms.count(builtin), 1)
+            self.assertEqual(len(check.check_forbidden(path, terms)), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

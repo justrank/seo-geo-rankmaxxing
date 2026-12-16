@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Repository checks: typography, skill frontmatter, directory data and forbidden terms.
 
-Forbidden terms come from the FORBIDDEN_TERMS environment variable, one per line.
+Forbidden terms come from the FORBIDDEN_TERMS environment variable, one per line, plus a short
+built-in list kept in ROT13 so the terms themselves never appear in the repository.
 """
+import codecs
 import datetime
 import json
 import os
@@ -15,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BANNED_DASHES = {"\u2013": "en dash", "\u2014": "em dash"}
 MAX_DESCRIPTION = 1024
+BUILTIN_TERMS = [codecs.decode(term, "rot13") for term in ("qngnsbefrb",)]
 
 
 def read_text(path):
@@ -208,10 +211,21 @@ def run(root=ROOT, terms=()):
     return errors
 
 
+def forbidden_terms(env_value):
+    """Built-in terms first (stable #N), then the ones from the environment, without repeats."""
+    terms = list(BUILTIN_TERMS)
+    for term in env_value.splitlines():
+        term = term.strip()
+        if term and term.lower() not in (t.lower() for t in terms):
+            terms.append(term)
+    return terms
+
+
 def main():
-    terms = [t.strip() for t in os.environ.get("FORBIDDEN_TERMS", "").splitlines() if t.strip()]
-    if not terms:
-        print("warning: FORBIDDEN_TERMS is empty, forbidden term check skipped", file=sys.stderr)
+    env_value = os.environ.get("FORBIDDEN_TERMS", "")
+    if not env_value.strip():
+        print("warning: FORBIDDEN_TERMS is empty, only the built-in terms are checked", file=sys.stderr)
+    terms = forbidden_terms(env_value)
     errors = run(terms=terms)
     for error in errors:
         print(error.replace(f"{ROOT}{os.sep}", ""), file=sys.stderr)
