@@ -1,8 +1,8 @@
-# Sprawdzenie pozycji: Barbers Lab (barberslab.pl)
+# Sprawdzenie pozycji: Example Salon (example-salon.pl)
 
 Przykład wyniku skilla `rank-check` z próby na żywo, 2026-12-16.
 
-Narzędzia: Search Console (dane z historii OS, domena barberslab.pl, 28 dni 2026-11-17 do 2026-12-14) - zadziałało. Przeglądarka headless z serwera w Finlandii, niezalogowana, google.com z hl=pl i gl=pl - Google pokazał stronę "unusual traffic" (CAPTCHA) już przy pierwszym zapytaniu, więc stop, żadnego obchodzenia; z przeglądarki nie ma żadnej pozycji. Narzędzie wyszukiwania (nie Google, tylko kontrola poboczna) - użyte dla trzech fraz z briefu. Brak pliku `rankmaxxing/keywords.md`, więc frazy pochodzą z briefu i z danych Search Console.
+Narzędzia: Search Console (dane z historii OS, domena example-salon.pl, 28 dni 2026-11-17 do 2026-12-14) - zadziałało. Przeglądarka headless z serwera w Finlandii, niezalogowana, google.com z hl=pl i gl=pl - Google pokazał stronę "unusual traffic" (CAPTCHA) już przy pierwszym zapytaniu, więc stop, żadnego obchodzenia; z przeglądarki nie ma żadnej pozycji. Narzędzie wyszukiwania (nie Google, tylko kontrola poboczna) - użyte dla trzech fraz z briefu. Brak pliku `rankmaxxing/keywords.md`, więc frazy pochodzą z briefu i z danych Search Console.
 
 Uwaga do danych: brief mówił o barberze w Krakowie, ale strona i Search Console pokazują lokal w Warszawie (Mokotów, wejście od ul. Kurtyki, obok Westfield Mokotów). Frazy krakowskie sprawdziłem, jak zlecono, ale to nie jest rynek tej firmy.
 
@@ -14,8 +14,8 @@ Frazy z Search Console (wszystkie miejsca razem, urządzenia razem, 28 dni; pozy
 
 | Fraza | Pozycja | Adres, który się wyświetla | Metoda | Miejsce | Język | Urządzenie | Pola nad wynikiem | Domeny wyżej | Zmiana |
 |---|---|---|---|---|---|---|---|---|---|
-| barbers lab (marka) | 3,6 (183 wyśw., 22 kliknięć) | nieznany (zapytanie x strona niedostępne) | search-console | wszystkie (głównie PL) | pl | wszystkie | nieznane | nieznane | pierwsze sprawdzenie |
-| barbers lab mokotów | 1,1 (32 wyśw., 10 kliknięć) | nieznany | search-console | wszystkie | pl | wszystkie | nieznane | nieznane | pierwsze sprawdzenie |
+| example salon (marka) | 3,6 (183 wyśw., 22 kliknięć) | nieznany (zapytanie x strona niedostępne) | search-console | wszystkie (głównie PL) | pl | wszystkie | nieznane | nieznane | pierwsze sprawdzenie |
+| example salon mokotów | 1,1 (32 wyśw., 10 kliknięć) | nieznany | search-console | wszystkie | pl | wszystkie | nieznane | nieznane | pierwsze sprawdzenie |
 | barber mokotów | 4,4 (104 wyśw., 28 kliknięć) | nieznany | search-console | wszystkie | pl | wszystkie | nieznane | nieznane | pierwsze sprawdzenie |
 | barber warszawa | 12,3 (90 wyśw., 25 kliknięć) | nieznany | search-console | wszystkie | pl | wszystkie | nieznane | nieznane | pierwsze sprawdzenie |
 | fryzjer męski mokotów | 13,7 (18 wyśw., 0 kliknięć) | nieznany | search-console | wszystkie | pl | wszystkie | nieznane | nieznane | pierwsze sprawdzenie |

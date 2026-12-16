@@ -1,10 +1,10 @@
-# Google Business Profile audit: Barbers Lab
+# Google Business Profile audit: Example Salon
 
 Przykład wyniku skilla `gbp-audit` z próby na żywo, 2026-12-16.
 
-Narzędzia: headless Chromium (Playwright) z serwera w Finlandii, bez logowania, hl=pl, gl=pl. Google Maps zablokował zapytanie stroną "Sorry... automated queries", więc zatrzymano się bez obchodzenia blokady: profilu w Maps nie widziano, konkurentów nie odczytano. Pobrano tylko stronę barberslab.pl (dane strukturalne i treść). Panel właściciela nie był dostępny (not checked). Search Console i Keyword Planner nie były używane.
+Narzędzia: headless Chromium (Playwright) z serwera w Finlandii, bez logowania, hl=pl, gl=pl. Google Maps zablokował zapytanie stroną "Sorry... automated queries", więc zatrzymano się bez obchodzenia blokady: profilu w Maps nie widziano, konkurentów nie odczytano. Pobrano tylko stronę example-salon.pl (dane strukturalne i treść). Panel właściciela nie był dostępny (not checked). Search Console i Keyword Planner nie były używane.
 
-Business: Barbers Lab | Profile link: nie widziany w Maps; strona podaje link https://www.google.com/maps?cid=1659003582896504322 (nie otwarty) | Main phrase: barber Kraków (wg zlecenia)
+Business: Example Salon | Profile link: nie widziany w Maps; strona podaje link https://www.google.com/maps?cid=1659003582896504322 (nie otwarty) | Main phrase: barber Kraków (wg zlecenia)
 
 ## 2026-12-16: score nie do wyliczenia (108 punktów z 108 not checked)
 

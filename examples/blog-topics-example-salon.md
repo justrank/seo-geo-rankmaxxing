@@ -1,14 +1,14 @@
-# Tematy bloga: Barbers Lab
+# Tematy bloga: Example Salon
 
 Przykład wyniku skilla `blog-topics` z próby na żywo, 2026-12-16.
 
-Narzędzia: użyte Search Console (domena barberslab.pl, 30 dni do 2026-12-14, przez narzędzie OS), podpowiedzi wyszukiwarki (hl=pl, gl=pl, serwer w Finlandii), mapa strony i lista artykułów bloga, wynik skilla `keyword-planner` (`examples/keyword-planner-barberslab.md`). Niedostępne: Keyword Planner (brak dostępu do konta tej firmy), "Podobne pytania", wyniki wyszukiwania (format i luki u konkurencji), fora i grupy, pytania od właściciela. Dlatego format artykułu to w każdym temacie `not checked`, czyli domysł.
+Narzędzia: użyte Search Console (domena example-salon.pl, 30 dni do 2026-12-14, przez narzędzie OS), podpowiedzi wyszukiwarki (hl=pl, gl=pl, serwer w Finlandii), mapa strony i lista artykułów bloga, wynik skilla `keyword-planner` (`examples/keyword-planner-example-salon.md`). Niedostępne: Keyword Planner (brak dostępu do konta tej firmy), "Podobne pytania", wyniki wyszukiwania (format i luki u konkurencji), fora i grupy, pytania od właściciela. Dlatego format artykułu to w każdym temacie `not checked`, czyli domysł.
 
 Uwaga do zlecenia: zlecenie mówiło o Krakowie, ale strona i Search Console pokazują salon w Warszawie na Mokotowie. Plan jest dla Warszawy.
 
 Uwaga o stanie bloga: blog "Baza wiedzy" ma ok. 20 stron listy, a ja widziałem w mapie strony tylko część adresów artykułów (ok. 35). Przed napisaniem każdego nowego tematu trzeba sprawdzić, czy nie dubluje istniejącego artykułu.
 
-Site: barberslab.pl | Language: pl | Date: 2026-12-16
+Site: example-salon.pl | Language: pl | Date: 2026-12-16
 
 Sources used: Search Console 30 dni, autocomplete, mapa strony. Sources not used: Keyword Planner, "Podobne pytania", wyniki wyszukiwania, fora, właściciel (brak dostępu lub nie sprawdzono).
 

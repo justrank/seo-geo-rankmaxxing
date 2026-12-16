@@ -71,7 +71,7 @@ Google treats them almost the same.
 | `transactional` | to buy or book a named service | beard trim price | service page with price |
 | `commercial` | to compare before choosing | best barber in Kraków, barber or hairdresser | comparison or guide page, reviews |
 | `informational` | to learn | how to trim a beard at home | blog article (`blog-topics`) |
-| `brand` | this business or a competitor | barbers lab opinie | home page, profiles; competitor brands are not targets |
+| `brand` | this business or a competitor | example salon opinie | home page, profiles; competitor brands are not targets |
 
 When unsure, look at the results page: if it shows the map pack and business sites, the intent is
 local or transactional; if it shows articles and videos, informational. The results page decides,

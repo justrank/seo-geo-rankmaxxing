@@ -1,14 +1,14 @@
-# Local rank: Barbers Lab
+# Local rank: Example Salon
 
 Przykład wyniku skilla `local-rank` z próby na żywo, 2026-12-16.
 
-Narzędzia: headless Chromium (Playwright) z serwera w Finlandii, bez logowania, hl=pl, gl=pl; IP nie jest z Krakowa ani z Polski. Google Maps zablokował pierwsze zapytanie stroną "Sorry... automated queries" (po odrzuceniu zgody cookies). Zgodnie ze skillem zatrzymano się po tym jednym zapytaniu, bez obchodzenia blokady. Wynik: żadna pozycja nie została zmierzona. Użyto jeszcze zwykłego pobrania strony barberslab.pl (dane strukturalne). Search Console i Keyword Planner nie były potrzebne do tego skilla i nie były używane.
+Narzędzia: headless Chromium (Playwright) z serwera w Finlandii, bez logowania, hl=pl, gl=pl; IP nie jest z Krakowa ani z Polski. Google Maps zablokował pierwsze zapytanie stroną "Sorry... automated queries" (po odrzuceniu zgody cookies). Zgodnie ze skillem zatrzymano się po tym jednym zapytaniu, bez obchodzenia blokady. Wynik: żadna pozycja nie została zmierzona. Użyto jeszcze zwykłego pobrania strony example-salon.pl (dane strukturalne). Search Console i Keyword Planner nie były potrzebne do tego skilla i nie były używane.
 
-Business (name as on Maps): Barbers Lab (nazwa ze strony i danych strukturalnych, nie widziana w Maps) | Pin: 52.18107, 21.00098 (współrzędne ze strony, nie z pinu w Maps) | Categories: nie sprawdzono (strona opisuje typ HairSalon)
+Business (name as on Maps): Example Salon (nazwa ze strony i danych strukturalnych, nie widziana w Maps) | Pin: 52.18107, 21.00098 (współrzędne ze strony, nie z pinu w Maps) | Categories: nie sprawdzono (strona opisuje typ HairSalon)
 
 ## Ważna uwaga o założeniu próby
 
-Zlecenie mówiło o salonie w Krakowie i frazie "barber Kraków". Strona barberslab.pl podaje adres: ul. Wołoska 3, 02-675 Warszawa (Mokotów). Salon w Warszawie nie ma sensu mierzyć dla frazy z Krakowem: siatka wokół jego pinu pokazałaby Warszawę, a fraza z miastem ciągnie wyniki do Krakowa niezależnie od punktu. To dokładnie przypadek, o którym skill mówi w kroku 1.2 (fraza bez nazwy miasta, bo miejsce wyznacza punkt). Poniżej plan dla faktycznej lokalizacji.
+Zlecenie mówiło o salonie w Krakowie i frazie "barber Kraków". Strona example-salon.pl podaje adres: ul. Wołoska 3, 02-675 Warszawa (Mokotów). Salon w Warszawie nie ma sensu mierzyć dla frazy z Krakowem: siatka wokół jego pinu pokazałaby Warszawę, a fraza z miastem ciągnie wyniki do Krakowa niezależnie od punktu. To dokładnie przypadek, o którym skill mówi w kroku 1.2 (fraza bez nazwy miasta, bo miejsce wyznacza punkt). Poniżej plan dla faktycznej lokalizacji.
 
 ## 2026-12-16: barber (plan, nie wykonano)
 

@@ -1,12 +1,12 @@
-# Barbers Lab: ocena opinii pod kątem usunięcia (review-removal)
+# Example Salon: ocena opinii pod kątem usunięcia (review-removal)
 
 Przykład wyniku skilla `review-removal` z próby na żywo, 2026-12-16.
 
 Narzędzia: Google Maps przez przeglądarkę headless z serwera w Finlandii (bez logowania, bez konta właściciela, więc nie sprawdziłem narzędzia statusu opinii ani nie zgłaszałem niczego), strona zasad Google pobrana zwykłym HTTP, Booksy jako strona publiczna. Google pokazał "unusual traffic" po kilku zapytaniach, więc się zatrzymałem; teksty opinii są skrócone, gwiazdek pojedynczych opinii Google nie odczytałem. Nic nie zgłoszono.
 
-Uwaga: salon to Barbers Lab Warszawa Mokotów (nie Kraków, jak w zleceniu). Autorów opinii nie podaję.
+Uwaga: salon to Example Salon Warszawa Mokotów (nie Kraków, jak w zleceniu). Autorów opinii nie podaję.
 
-Business: Barbers Lab, Warszawa Mokotów | Platform: Google (Mapy), dodatkowo Booksy
+Business: Example Salon, Warszawa Mokotów | Platform: Google (Mapy), dodatkowo Booksy
 
 Sprawdzenie zasad: otworzyłem aktualną stronę zasad Google Business Profile "Prohibited & restricted content" (support.google.com/business/answer/7400114) i potwierdziłem, że istnieją kategorie: fake engagement, conflict of interest, off-topic (komentarz ogólny, polityczny, "personal rants"), harassment, hate speech, offensive content, profanity, sexually explicit, advertising and solicitation (m.in. telefony i linki w opinii), unclear and repetitive content. Link w `references/policies.md` skilla (answer/4596773) prowadzi dziś do strony "Zgłaszanie nieodpowiednich opinii", nie do listy kategorii, więc właściciel powinien używać linku 7400114. Kategoria "Not helpful" z referencji nazywa się teraz "Unclear and repetitive content".
 
@@ -16,11 +16,11 @@ Sprawdzenie zasad: otworzyłem aktualną stronę zasad Google Business Profile "
 | Opinia B, ok. 1 mies. temu, gwiazdki nieodczytane | "Nic szczególnego, fryzjerka na osiedlu daje podobny efekt i 4 razy taniej..." | keep | brak | krytyka ceny i jakości, ostra, ale to opinia o doświadczeniu; kwota 180 zł nie zgadza się z cennikiem strony (140 zł), co nie jest podstawą do zgłoszenia | nie zgłaszano | brak | nie dotyczy |
 | Opinia C, ok. 1 mies. temu, gwiazdki nieodczytane | "Niski poziom usług. Cena 140-160 zł..." | keep (ewentualnie maybe, jeśli właściciel udowodni, że autora nigdy nie było w salonie) | brak pewnej kategorii | krótka, bez szczegółów, ale zgodna z tematem; "not a customer" bez dowodu to słaby powód | nie zgłaszano | brak | nie dotyczy |
 
-Uczciwy wniosek: żadna z trzech widzianych niskich opinii nie łamie zasad. To opinie klientów o ich doświadczeniu, w tym niesprawiedliwie surowe. Zgłoszenie nic by nie dało, a mogłoby źle wyglądać. Właściwa droga to rzeczowa odpowiedź (szkice B i C w `examples/review-reply-barberslab.md`; opinia A ma już odpowiedź właściciela). Wskazówka dla właściciela: Google zaznacza, że opinie "nie są weryfikowane", więc jeśli w grafiku nie ma wizyty autora C, to można zgłosić raz, ale przy braku dowodu spodziewaj się odpowiedzi "no violation". Nic nie jest gwarantowane. Wzorzec serii (wiele opinii w krótkim czasie, to samo brzmienie) nie wystąpił: trzy opinie z różnych tygodni, o różnej treści.
+Uczciwy wniosek: żadna z trzech widzianych niskich opinii nie łamie zasad. To opinie klientów o ich doświadczeniu, w tym niesprawiedliwie surowe. Zgłoszenie nic by nie dało, a mogłoby źle wyglądać. Właściwa droga to rzeczowa odpowiedź (szkice B i C w `examples/review-reply-example-salon.md`; opinia A ma już odpowiedź właściciela). Wskazówka dla właściciela: Google zaznacza, że opinie "nie są weryfikowane", więc jeśli w grafiku nie ma wizyty autora C, to można zgłosić raz, ale przy braku dowodu spodziewaj się odpowiedzi "no violation". Nic nie jest gwarantowane. Wzorzec serii (wiele opinii w krótkim czasie, to samo brzmienie) nie wystąpił: trzy opinie z różnych tygodni, o różnej treści.
 
 Notes: Booksy (588 opinii, wszystkie widziane z oznaczeniem "Potwierdzony klient", ocena 5,0) nie wymaga działań: platforma pozwala oceniać tylko po wizycie, więc usuwa opinie głównie za nadużycia i dane osobowe.
 
-Reply posted meanwhile: żaden wpis nie został opublikowany; szkice w `examples/review-reply-barberslab.md` (status draft).
+Reply posted meanwhile: żaden wpis nie został opublikowany; szkice w `examples/review-reply-example-salon.md` (status draft).
 
 ## Przykład zmyślony do ilustracji (to NIE jest prawdziwa opinia salonu)
 

@@ -1,4 +1,4 @@
-# Sprawdzenie AI Overview: Barbers Lab (barberslab.pl)
+# Sprawdzenie AI Overview: Example Salon (example-salon.pl)
 
 Przykład wyniku skilla `ai-overview-check` z próby na żywo, 2026-12-16.
 
@@ -8,7 +8,7 @@ Uwaga do danych: brief mówił o barberze w Krakowie, ale strona i Search Consol
 
 Pokazano: `yes`, `no`, `on click`, `unknown` (powód). Firma: `cited`, `named`, `absent`.
 
-Firma: Barbers Lab | Strona: barberslab.pl | Konkurenci do obserwowania: nieznani z AI Overview. Z wyszukiwania pobocznego (to nie jest AI Overview) w wynikach pojawiają się katalogi Booksy i Fresha, galeria Westfield Mokotów oraz kb.pl (cenniki).
+Firma: Example Salon | Strona: example-salon.pl | Konkurenci do obserwowania: nieznani z AI Overview. Z wyszukiwania pobocznego (to nie jest AI Overview) w wynikach pojawiają się katalogi Booksy i Fresha, galeria Westfield Mokotów oraz kb.pl (cenniki).
 
 ## 2026-12-16: miejsce nieustalone (IP w Finlandii), język pl, zalogowany nie, urządzenie desktop
 
@@ -18,7 +18,7 @@ W Polsce AI Overview bywa pokazywany tylko zalogowanym dorosłym użytkownikom, 
 |---|---|---|---|---|---|
 | barber Mokotów | unknown (CAPTCHA, niezalogowany) / not checked | nie widziałem | nie widziałem | nieznane | nieznani |
 | barber Warszawa | unknown (CAPTCHA, niezalogowany) / not checked | nie widziałem | nie widziałem | nieznane | nieznani |
-| barbers lab (marka) | unknown (CAPTCHA, niezalogowany) / not checked | nie widziałem | nie widziałem | nieznane | nieznani |
+| example salon (marka) | unknown (CAPTCHA, niezalogowany) / not checked | nie widziałem | nie widziałem | nieznane | nieznani |
 | ile kosztuje strzyżenie męskie | unknown (CAPTCHA, niezalogowany) / not checked | nie widziałem | nie widziałem | nieznane | nieznani |
 | strzyżenie brody Kraków | unknown (CAPTCHA, niezalogowany) / not checked | nie widziałem | nie widziałem | nieznane | nieznani |
 | barber Kraków | unknown (CAPTCHA, niezalogowany) / not checked | nie widziałem | nie widziałem | nieznane | nieznani |
