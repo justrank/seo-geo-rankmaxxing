@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.0
+
+- Eight new skills that work with the tools of the user's own AI, without paid data:
+  `keyword-planner` (phrases for a local business, demand only from the user's Search Console or
+  Keyword Planner), `blog-topics` (topics from real questions with intent), `rank-check` (position
+  in Google), `local-rank` (position in Google Maps on a grid of points), `ai-overview-check`
+  (AI Overview shown, cited sources, the business among them), `gbp-audit` (Google Business
+  Profile completeness), `review-reply` (reply drafts) and `review-removal` (report and appeal).
+- `rankmaxxing` routes to the new skills and lists their state files.
+- The repository check has a built-in list of forbidden terms, in addition to the CI secret.
+- Examples of each new skill on one business in `examples/`.
+
 ## 0.1.11
 
 - New skill `seo-geo-answers`: collects the questions customers really ask and writes factual

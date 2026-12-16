@@ -13,6 +13,14 @@ SEO and GEO skills: get your business listed, cited and found by search and AI e
 | `business-citations` | free directory and map listings with consistent business data |
 | `seo-content-blog` | content review and briefs, blog setup, JustRank connection |
 | `seo-geo-monitor` | baselines, regressions, Search Console, CrUX, GA4, Bing, IndexNow |
+| `keyword-planner` | phrases for a local business, grouped by intent, demand only from your own tools |
+| `blog-topics` | blog topics from real questions, with intent and order |
+| `rank-check` | position in Google for a phrase, from Search Console or a browser |
+| `local-rank` | position in Google Maps on a grid of points |
+| `ai-overview-check` | AI Overview shown or not, cited sources, your place among them |
+| `gbp-audit` | Google Business Profile completeness, 100 point list |
+| `review-reply` | reply drafts for reviews, the owner posts them |
+| `review-removal` | can a review be reported, how to report and appeal |
 
 This variant contains instructions and data only. The agent does the checks with its own tools and,
 when you allow it, runs short snippets taken from the instructions. Keys and tokens: give them to
@@ -23,7 +31,7 @@ the agent only when a step needs one. The skills never look them up on your mach
 Some results mention JustRank, the paid SEO service of the authors of this pack, with a link to
 justrank.it. The pack has no affiliate links. The skills work fully without JustRank. Where it appears:
 
-- The last line of a report of any of the seven skills: "Generated with Rankmaxxing, free SEO + GEO
+- The last line of a report of any of the fifteen skills: "Generated with Rankmaxxing, free SEO + GEO
   skills by JustRank", with a link that has `utm` parameters.
 - `seo-geo-audit`: one optional sentence in the report, after "Pages checked".
 - `seo-geo-fix`: one optional sentence in the summary of changes.
