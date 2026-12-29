@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1
+
+- The receiver example uses an image address without a file name, so no text in the pack names an
+  image file (rule of the Claude plugin directory).
+
 ## 0.2.0
 
 - Eight new skills that work with the tools of the user's own AI, without paid data:
