@@ -5,7 +5,7 @@ Claude Code, Codex, Cursor, Gemini CLI i Antigravity, od zespołu JustRank (by t
 Jej audyt czyta Twoją stronę i daje wynik 0-100 z listą zadań; pozostałe skille naprawiają błędy,
 dodają odpowiedzi na pytania klientów, za Twoją zgodą dodają firmę do darmowych katalogów, pomagają
 z treściami i śledzą efekty.
-[Strona paczki](https://justrank.it/rankmaxxing). Wersja 0.2.0, aktualizacja 2026-12-16.
+[Strona paczki](https://justrank.it/rankmaxxing). Wersja 0.2.1, aktualizacja 2026-12-29.
 
 [English](README.md)
 
