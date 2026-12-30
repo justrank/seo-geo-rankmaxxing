@@ -10,8 +10,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 import build_claude_directory as builder  # noqa: E402
 
 OUT = ROOT / builder.OUT
-ALLOWED = {".md", ".txt", ".json", ".yaml", ".yml", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico"}
-IMAGES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico"}
+# No images: the automated review of the directory refuses a new plugin over them, icon included.
+ALLOWED = {".md", ".txt", ".json", ".yaml", ".yml"}
 FORBIDDEN = {
     "script file name": r"\b[\w-]+\.(py|sh)\b",
     "file run by a command": r"\b(python3?|php|node|bash|sh)\s+(-\w+\s+\S+\s+)*[\w./<>-]+\.(py|sh|php|js|mjs|ts)\b",
@@ -49,13 +49,11 @@ class ClaudeDirectory(unittest.TestCase):
                 self.assertIn(path.suffix, ALLOWED)
                 self.assertFalse(path.is_symlink())
         manifests = sorted(name for name in files() if name.startswith(".claude-plugin/"))
-        self.assertEqual(manifests, [".claude-plugin/icon.png", ".claude-plugin/plugin.json"])
+        self.assertEqual(manifests, [".claude-plugin/plugin.json"])
         self.assertNotIn("plugin.json", files())
 
     def test_no_forbidden_patterns(self):
         for name, path in files().items():
-            if path.suffix in IMAGES:
-                continue
             content = path.read_text(encoding="utf-8")
             for label, pattern in FORBIDDEN.items():
                 found = re.search(pattern, content)
@@ -70,7 +68,7 @@ class ClaudeDirectory(unittest.TestCase):
                     self.assertEqual(len(fences) % 2, 0)
 
     def test_text_files_are_small(self):
-        size = sum(path.stat().st_size for path in files().values() if path.suffix not in IMAGES)
+        size = sum(path.stat().st_size for path in files().values())
         self.assertLess(size, 500 * 1024)
 
     def test_skills_match(self):
