@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
 import build_openai_directory as builder  # noqa: E402
-from test_claude_directory import FORBIDDEN, IMAGES  # noqa: E402
+from test_claude_directory import FORBIDDEN  # noqa: E402
 
 OUT = ROOT / builder.OUT
 
@@ -43,7 +43,7 @@ class OpenAIDirectory(unittest.TestCase):
             with self.subTest(name):
                 self.assertIn(path.suffix, {".md", ".json", ".png"})
                 self.assertNotIn("hooks", name)
-                if path.suffix not in IMAGES:
+                if path.suffix != ".png":
                     content = path.read_text(encoding="utf-8")
                     for label, pattern in FORBIDDEN.items():
                         self.assertIsNone(re.search(pattern, content), label)

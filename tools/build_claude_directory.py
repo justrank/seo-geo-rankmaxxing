@@ -226,7 +226,6 @@ def build(root=ROOT):
     files = {}
     manifest = json.loads((root / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
     files[".claude-plugin/plugin.json"] = (json.dumps(manifest, indent=2) + "\n").encode()
-    files[".claude-plugin/icon.png"] = (root / "assets" / "icon.png").read_bytes()
     files["README.md"] = (root / EXTRA / "README.md").read_bytes()
     files["LICENSE.md"] = (root / "LICENSE").read_bytes()
     files["data/LICENSE.md"] = (root / "data" / "LICENSE").read_bytes()

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.3
+
+- The variant for the Claude directory has no image files. The other variants are unchanged.
+
 ## 0.2.2
 
 - The variant for the OpenAI plugin directory no longer asks for keys or tokens. `seo-geo-monitor`
