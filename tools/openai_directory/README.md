@@ -12,7 +12,7 @@ SEO and GEO skills: get your business listed, cited and found by search and AI e
 | `seo-geo-answers` | questions and answers on the site: FAQ and offer pages AI can quote |
 | `business-citations` | free directory and map listings with consistent business data |
 | `seo-content-blog` | content review and briefs, blog setup, JustRank connection |
-| `seo-geo-monitor` | baselines, regressions, Search Console, CrUX, GA4, Bing, IndexNow |
+| `seo-geo-monitor` | baselines, regressions, reports from Search Console, GA4 and Bing data, Core Web Vitals, IndexNow |
 | `keyword-planner` | phrases for a local business, grouped by intent, demand only from your own tools |
 | `blog-topics` | blog topics from real questions, with intent and order |
 | `rank-check` | position in Google for a phrase, from Search Console or a browser |
@@ -30,8 +30,9 @@ keywords, AI visibility and Search Console data. The skills work without an acco
 server.
 
 This variant contains instructions and data only. The agent does the checks with its own tools and,
-when you allow it, runs short snippets taken from the instructions. Keys and tokens: give them to
-the agent only when a step needs one. The skills never look them up on your machine.
+when you allow it, runs short snippets taken from the instructions. The skills never ask for
+passwords, keys or tokens. JustRank data comes through the OAuth sign in on justrank.it; other
+numbers come from exports you attach.
 
 ## Personal data
 

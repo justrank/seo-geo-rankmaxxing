@@ -178,7 +178,7 @@ Up to 10,000 addresses per request, all on `host`.
 """,
 }
 
-def apply(source, edit, root=ROOT):
+def apply(source, edit, root=ROOT, extra=EXTRA):
     kind, key, value = edit
     if key not in source:
         raise ValueError(f"text not found: {key!r}")
@@ -195,7 +195,7 @@ def apply(source, edit, root=ROOT):
     else:
         new = ""
         if value:
-            new = INLINE.get(value) or (root / EXTRA / "sections" / f"{value}.md").read_text(encoding="utf-8")
+            new = INLINE.get(value) or (root / extra / "sections" / f"{value}.md").read_text(encoding="utf-8")
         if kind == "block":
             fences = [i for i, row in enumerate(rows) if row.lstrip().startswith("```")]
             start, last = next((a, b) for a, b in zip(fences[::2], fences[1::2]) if a < start < b)
@@ -207,10 +207,10 @@ def apply(source, edit, root=ROOT):
     return "".join(rows[:start]) + new + "".join(rows[end:])
 
 
-def transform(relative, source, root=ROOT):
-    for edit in EDITS.get(relative, []):
+def transform(relative, source, root=ROOT, edits=EDITS, extra=EXTRA):
+    for edit in edits.get(relative, []):
         try:
-            source = apply(source, edit, root)
+            source = apply(source, edit, root, extra)
         except (ValueError, StopIteration) as error:
             raise ValueError(f"{relative}: {edit[1]!r} not found, update the edits of this file") from error
     return source

@@ -1,15 +1,12 @@
-# Chrome UX Report (CrUX) key
+# Core Web Vitals of real visitors
 
-Free. Field data from real Chrome users: what Google uses for Core Web Vitals.
+Free, no account. The numbers come from the Chrome UX Report, field data from real Chrome users:
+what Google uses for Core Web Vitals. PageSpeed Insights shows them for any public address.
 
-1. https://console.cloud.google.com: pick a project.
-2. APIs and Services, Library: enable **Chrome UX Report API**.
-3. Credentials, Create credentials, **API key**. Restrict it to the Chrome UX Report API.
-4. Give the key to the agent when it asks (`YOUR_API_KEY` in requests). Requests:
-   `running-monitoring.md`.
-
-
-- `found: false` means too few real visits. Try the whole site (`origin`), and use PageSpeed
-  Insights lab data from the `seo-geo-audit` skill for the single page.
+- Request: see `running-monitoring.md`, part "Core Web Vitals".
+- In a browser: https://pagespeed.web.dev, enter the address, read "Discover what your real users
+  are experiencing". "Origin" there means the whole site.
+- No field data means too few real visits. Try the whole site, and use the lab data of the same
+  report for the single page.
 - Values are the 75th percentile. Each period covers 28 days, so a fix shows fully after 4 weeks.
-- Limit: 150 requests per minute per project.
+- For a history compare the snapshots in `rankmaxxing/baseline/`.

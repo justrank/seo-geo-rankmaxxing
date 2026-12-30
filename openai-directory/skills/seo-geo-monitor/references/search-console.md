@@ -1,40 +1,34 @@
-# Search Console access
+# Search Console data
 
-Free. The user needs to be an owner or user of the property.
+Free. The user needs to be an owner or user of the property. No property yet: open
+https://search.google.com/search-console, add a **Domain** property and put the TXT record it shows
+into the DNS of the domain. Data starts collecting from verification.
 
-## 1. Property
+## With a JustRank account
 
-No property yet: open https://search.google.com/search-console, add a **Domain** property and put
-the TXT record it shows into the DNS of the domain. Data starts collecting from verification.
+The user connects Google in the JustRank panel, on Google's own consent page. The plugin's
+`justrank` server (sign in on justrank.it) then answers:
 
-## 2. Token
+- `get_traffic`: clicks and impressions by day, the last 28 days against the 28 before, the best
+  articles, and `ai_answers` (AI Overviews and AI Mode).
 
-The user creates it in the browser, in Google's OAuth 2.0 Playground
-(https://developers.google.com/oauthplayground):
+When it says that Search Console is not connected, tell the user where to connect it (the
+`panel_url` of the answer) or use an export.
 
-1. Step 1, "Input your own scopes": `https://www.googleapis.com/auth/webmasters.readonly`, and for
-   GA4 also `https://www.googleapis.com/auth/analytics.readonly`. Authorize with the Google account
-   that has access to the property.
-2. Step 2, "Exchange authorization code for tokens".
-3. Give the access token to the agent. It takes the place of `YOUR_ACCESS_TOKEN` in requests.
+## Without an account: an export
 
-The token lasts about an hour: create a new one when you get HTTP 401.
+Ask the user to do this in their own browser and attach the file:
 
-## Errors
+1. Performance, Search results. Date: Compare, last 28 days to previous period.
+2. Export, download as CSV or spreadsheet. It has the queries, pages, countries, devices and days.
+3. For AI Overviews and AI Mode: the same report with the filter for generative AI features, when
+   the property shows it. Available from 2026-05-18, without position.
+4. For one address: paste it into URL inspection and copy the result (indexed or not, the canonical
+   Google chose, the last crawl).
+5. Sitemaps: the status and the number of discovered pages.
 
-| Response | Meaning |
-|---|---|
-| 401 | token expired or wrong: create a new one |
-| 403, "quota project" | send the header `x-goog-user-project: <your project id>` |
-| 403, "API has not been used" | enable the API (step 2) |
-| 403, "insufficient permission" | this Google account has no access to the property, or the property name differs: use the exact string from the list of sites |
+## Reading the numbers
 
-## What the requests give
-
-- `performance`: clicks, impressions, CTR, position. Data is usually 2 to 3 days late, dates are in
-  Pacific Time, and the API returns top rows rather than every row.
-- `generativeAi`: only generative AI features of Google Search (AI Overviews, AI
-  Mode). Available from 2026-05-18, without position.
-- `inspect`: whether the address is indexed, the canonical Google chose, the last crawl. About 2000
-  requests per property per day.
-- `sitemaps`: submitted sitemaps, last read, errors and warnings.
+- Data is usually 2 to 3 days late and dates are in Pacific Time.
+- An export has at most 1000 rows per table, so the rows do not add up to the total.
+- Rare queries are hidden for privacy.

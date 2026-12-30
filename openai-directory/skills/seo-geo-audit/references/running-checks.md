@@ -95,7 +95,7 @@ Parse every `application/ld+json` block. An error is: invalid JSON, no `@context
 https://pagespeedonline.googleapis.com/pagespeedonline/v5/runPagespeed?url=PAGE_URL&strategy=mobile&category=performance
 ```
 
-No key is needed; `&key=YOUR_API_KEY` raises the quota when the user has one. Use `desktop` as the
+No account is needed. Use `desktop` as the
 strategy for desktop. Prefer field data from `loadingExperience.metrics`:
 `LARGEST_CONTENTFUL_PAINT_MS`, `INTERACTION_TO_NEXT_PAINT`, `CUMULATIVE_LAYOUT_SHIFT_SCORE`
 (divide by 100); say when `origin_fallback` is set. Without field data report the lab values, which

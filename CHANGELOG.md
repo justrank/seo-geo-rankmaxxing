@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2
+
+- The variant for the OpenAI plugin directory no longer asks for keys or tokens. `seo-geo-monitor`
+  there reads Search Console through the JustRank sign in or from the owner's exports, GA4 and Bing
+  from exports, and Core Web Vitals from a public check. The other variants are unchanged.
+
 ## 0.2.1
 
 - The receiver example uses an image address without a file name, so no text in the pack names an

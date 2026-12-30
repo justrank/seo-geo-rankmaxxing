@@ -30,8 +30,8 @@ without running JavaScript.
 - Delivery `id` in a table with a unique key; a repeat returns the stored answer.
 - Spent nonces in a shared store (cache or table with expiry), 600 seconds. Process memory is not
   enough with more than one instance.
-- The secret: `YOUR_API_KEY` in the examples, the value the user gives for this connection, at
-  least 32 random bytes. Never commit the real one.
+- The signing secret: `RECEIVER_SECRET` in the examples, at least 32 random bytes. The user makes
+  it and types it into the server settings and the JustRank panel. Never ask for it.
 
 ## Delivery logic (same in every stack)
 
@@ -81,7 +81,7 @@ export async function POST(request: Request) {
   const raw = Buffer.from(await request.arrayBuffer()) // before any parsing
   const header = (name: string) => request.headers.get(name)
   const path = new URL(request.url).pathname
-  if (!signatureOk(raw, header, 'POST', path, 'YOUR_API_KEY')) return new Response(null, { status: 401 })
+  if (!signatureOk(raw, header, 'POST', path, RECEIVER_SECRET)) return new Response(null, { status: 401 })
   if (!(await store.claimNonce(header('x-nonce')!, 600))) return new Response(null, { status: 401 })
 
   const { status, body } = await handleDelivery(JSON.parse(raw.toString('utf8')), store)
@@ -132,7 +132,7 @@ export const POST: APIRoute = async ({ request }) => {
 ```php
 $raw = $request->getContent();                                  // raw bytes
 $path = parse_url($request->getRequestUri(), PHP_URL_PATH);     // as signed
-abort_unless(signature_ok($raw, $request->server->all(), 'POST', $path, 'YOUR_API_KEY'), 401);
+abort_unless(signature_ok($raw, $request->server->all(), 'POST', $path, RECEIVER_SECRET), 401);
 abort_unless(Cache::add('justrank:'.$request->header('X-Nonce'), true, 600), 401);
 ```
 

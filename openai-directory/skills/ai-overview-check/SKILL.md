@@ -68,7 +68,7 @@ AI Mode answers are longer and cite more sources, and they vary more between tri
 The Performance report can be filtered to Google's generative AI features (AI Overviews and AI
 Mode), from 2026-05-18, without positions. It shows the queries and pages that got impressions and
 clicks there, over all places and users: real data, unlike a single check. The `seo-geo-monitor`
-skill reads it (`performance --generative-ai`); in the Search Console panel it is the search
+skill reads it; in the Search Console panel it is the search
 appearance filter for AI features. If the connected tool has no such filter, write `not checked`
 for this step; the overall Web report does not tell AI traffic apart. Use it to add phrases you did
 not think of.

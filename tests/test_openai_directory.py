@@ -48,6 +48,16 @@ class OpenAIDirectory(unittest.TestCase):
                     for label, pattern in FORBIDDEN.items():
                         self.assertIsNone(re.search(pattern, content), label)
 
+    def test_no_skill_asks_for_login_data(self):
+        for name, path in files().items():
+            if path.suffix != ".md" or not name.startswith("skills/"):
+                continue
+            content = path.read_text(encoding="utf-8")
+            with self.subTest(name):
+                self.assertNotRegex(content, r"YOUR_(API_KEY|ACCESS_TOKEN)|Authorization: Bearer|apikey=|[?&]key=")
+                if "seo-geo-monitor" in name:
+                    self.assertNotRegex(content, r"(?i)access token|api key|oauth client|\bcredentials\b")
+
     def test_listing_fits_the_directory_limits(self):
         manifest = load(".codex-plugin/plugin.json")
         interface = manifest["interface"]
