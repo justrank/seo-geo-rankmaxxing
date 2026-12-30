@@ -8,7 +8,7 @@ For each address, without following the first redirect blindly, record:
 - when the final status is 200: `title`, `meta_description`, `h1`, `canonical`, `robots_meta`,
   `hreflang`, `js_only`, `word_count` (same rules as the page audit of `seo-geo-audit`) and
   `jsonld_types`, the sorted list of every `@type` in the JSON-LD blocks;
-- with a Chrome UX Report key: `cwv` with `lcp_ms`, `inp_ms`, `cls` for phones.
+- when field data exists (see "Core Web Vitals" below): `cwv` with `lcp_ms`, `inp_ms`, `cls` for phones.
 
 Save `rankmaxxing/baseline/YYYY-MM-DD.json` as `{"taken_at": ISO time, "pages": {url: fields}}`.
 Never overwrite an earlier snapshot: add the time to the name when the day already has one. A later
@@ -32,32 +32,20 @@ LCP 2500 and 4000 ms, INP 200 and 500 ms, CLS 0.1 and 0.25.
 
 ## Performance data
 
-Use only the sources the user connected. `YOUR_ACCESS_TOKEN` and `YOUR_API_KEY` are the values the
-user gave you. Do not print them or URLs that contain them.
+Use only the sources the user has. Search Console comes from the `justrank` server (`get_traffic`)
+or from an export, GA4 and Bing from exports or from numbers the user reads out: each guide in this
+folder says which report to open. Write down the period and the source next to every number.
 
-### Search Console
+Compare the last 28 complete days with the 28 before. With exports of two periods, match the rows
+by query or by page and list the biggest losses and gains in clicks first, then in impressions.
 
-Base address `https://www.googleapis.com/webmasters/v3`, header
-`Authorization: Bearer YOUR_ACCESS_TOKEN`. The property is `sc-domain:example.com` or the exact
-address listed by `GET /sites`, URL encoded in the path.
+## Core Web Vitals
 
-- `POST /sites/<property>/searchAnalytics/query` with `startDate`, `endDate`, `rowLimit` and
-  optional `dimensions` (`["page"]`, `["query"]`). Data is about 3 days late: compare the last 28
-  complete days with the 28 before.
-- For AI Overviews and AI Mode only, repeat the query with the search type `generativeAi`.
-- `GET /sites/<property>/sitemaps` lists sitemaps.
-- Inspect one address: `POST https://searchconsole.googleapis.com/v1/urlInspection/index:inspect`
-  with `{"inspectionUrl": "...", "siteUrl": "..."}`.
+```text
+https://pagespeedonline.googleapis.com/pagespeedonline/v5/runPagespeed?url=PAGE_URL&strategy=mobile&category=performance
+```
 
-### Chrome UX Report
-
-`POST https://chromeuxreport.googleapis.com/v1/records:queryRecord?key=YOUR_API_KEY` with
-`{"origin": "https://example.com"}` or `{"url": "..."}`, optionally `"formFactor": "PHONE"`. For
-the weekly history use `records:queryHistoryRecord`. HTTP 404 means not enough data.
-
-### Bing Webmaster Tools
-
-`GET https://ssl.bing.com/webmaster/api.svc/json/METHOD?apikey=YOUR_API_KEY&siteUrl=SITE`, where
-METHOD is `GetUserSites` (no `siteUrl`), `GetRankAndTrafficStats`, `GetQueryStats`,
-`GetPageStats`, `GetCrawlStats`, `GetFeeds` or `GetUrlSubmissionQuota`. Dates come as
-`/Date(milliseconds)/`.
+Read `loadingExperience.metrics` (this page) or `originLoadingExperience.metrics` (whole site):
+the `percentile` of `LARGEST_CONTENTFUL_PAINT_MS`, `INTERACTION_TO_NEXT_PAINT` and
+`CUMULATIVE_LAYOUT_SHIFT_SCORE` (divide by 100). On HTTP 429 mark it "not checked" and offer the
+browser check from `crux.md`.

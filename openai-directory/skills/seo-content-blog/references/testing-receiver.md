@@ -1,7 +1,8 @@
 # Testing a receiver
 
-The full rules are in `rest-receiver-v1.md`. `YOUR_API_KEY` below stands for the secret the user
-chose for the connection. For local tests use a throwaway secret. Never print the real one.
+The full rules are in `rest-receiver-v1.md`. Test locally with the throwaway secret below,
+never with the real one, and do not ask the user for it. The live address is tested by the user
+with **Test and connect** in the JustRank panel.
 
 Do not follow redirects. An HTML answer is a failure. Use `https`, except for `localhost`.
 
@@ -18,7 +19,7 @@ import urllib.parse
 import urllib.request
 
 URL = "http://localhost:8787/articles"
-SECRET = "YOUR_API_KEY"
+SECRET = "throwaway-secret-for-local-tests"
 
 
 def send(method, url, body=b"", secret=SECRET, nonce=None):

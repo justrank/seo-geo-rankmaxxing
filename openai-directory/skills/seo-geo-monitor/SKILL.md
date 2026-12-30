@@ -5,9 +5,9 @@ description: >
   (clicks, impressions, AI Overviews and AI Mode, URL inspection, sitemaps), Chrome UX Report
   (field Core Web Vitals and history), GA4 (organic and AI assistant traffic), Bing Webmaster Tools
   and IndexNow. Saves a baseline of key SEO elements and lists regressions such as a lost
-  canonical, a new noindex, broken structured data or changed titles. Use when the user asks to
-  monitor a site, check what changed, investigate a traffic drop, verify a release or migration,
-  get a monthly SEO report, connect Search Console, or notify search engines about new pages.
+  canonical, a new noindex, broken structured data or changed titles. Reads Search Console through the JustRank sign-in or from
+  the owner's exports. Use when the user asks to monitor a site, check what changed, investigate a traffic drop, verify a release or migration,
+  get a monthly SEO report, or notify search engines about new pages.
 ---
 
 # SEO + GEO monitoring
@@ -18,8 +18,7 @@ Answer in the language of the user and of the website. Work from the user's proj
 
 - Read only, with one exception: an IndexNow request notifies search engines. Run it only for addresses
   the user wants announced.
-- The user's own accounts and keys only. Keys never go into files in
-  the repository, never into the report, never echoed back.
+- The user's own data only. Never ask for login data: the user signs in on the provider's page.
 - Report numbers as measured. Say which period and which source. A source that is not connected is
   "not connected", never zero.
 - Do not promise rankings or citations in AI answers.
@@ -33,21 +32,21 @@ Answer in the language of the user and of the website. Work from the user's proj
 | a monthly report | sections 4 and 5 |
 | to announce new or changed pages | section 6 |
 
-## 2. Connect access
+## 2. Choose the data sources
 
 Ask which of these the user has. Skip the rest: every source is optional and the baseline works
-without any of them. Walk through one reference file at a time, step by step.
+without any of them.
 
-| Source | The user provides | Setup |
+| Source | How the numbers get here | Guide |
 |---|---|---|
-| Search Console | access token | [references/search-console.md](references/search-console.md) |
-| Chrome UX Report | API key | [references/crux.md](references/crux.md) |
-| GA4 | access token and property id | [references/ga4.md](references/ga4.md) |
-| Bing Webmaster Tools | API key | [references/bing-webmaster.md](references/bing-webmaster.md) |
-| IndexNow | key file on the site | [references/indexnow.md](references/indexnow.md) |
+| Search Console | the JustRank connection (sign in on justrank.it), or an export from the user | [references/search-console.md](references/search-console.md) |
+| GA4 | an export or the numbers the user reads out | [references/ga4.md](references/ga4.md) |
+| Bing Webmaster Tools | an export or the numbers the user reads out | [references/bing-webmaster.md](references/bing-webmaster.md) |
+| Core Web Vitals of real visitors | a public check, no account | [references/crux.md](references/crux.md) |
+| IndexNow | a public key file on the site | [references/indexnow.md](references/indexnow.md) |
 
-In requests, `YOUR_API_KEY` and `YOUR_ACCESS_TOKEN` stand for the value the user gave you for this
-task. Do not search the machine for keys or tokens.
+Never ask for a password, a sign-in code or any other login data, and do not accept them in the
+chat. Signing in happens only on the provider's own page.
 
 ## 3. Pick the pages
 
@@ -80,11 +79,10 @@ call it "blocked by the firewall" if visitors get the page. A changed title may 
 Compare the last 28 days with the 28 days before (and the same period a year earlier when the
 business is seasonal).
 
-The requests for Search Console, Chrome UX Report and Bing are in
-`references/running-monitoring.md`, part "Performance data".
+Where each number comes from: `references/running-monitoring.md`, parts "Performance data" and
+"Core Web Vitals".
 
-
-GA4 organic and AI assistant traffic: the two requests in [references/ga4.md](references/ga4.md).
+GA4 organic and AI assistant traffic: the two reports in [references/ga4.md](references/ga4.md).
 
 How to read a drop: impressions down means lost positions, lost indexing or lower demand (inspect
 those pages); position stable but CTR down means the results page changed (AI
@@ -129,5 +127,4 @@ the whole site on every run.
 ## Repeating it
 
 Offer to repeat this monthly: a calendar reminder, a scheduled agent task or a CI job that runs
-the baseline and the comparison. Access tokens for Google expire after about an hour, so a scheduled job
-needs its own credentials; the baseline runs without any.
+the baseline and the comparison. The baseline needs no account.
