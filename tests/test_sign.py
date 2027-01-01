@@ -72,6 +72,17 @@ class SendTestTest(unittest.TestCase):
         self.server.answer = (status, content_type, body)
         return send_test.check_event(self.url, "secret", event, **options)
 
+    def test_send_test_ids_are_uuid_v4(self):
+        import uuid
+
+        for event in ("article.publish", "article.update", "article.delete"):
+            body = send_test.envelope(event)
+            ids = [body["site"]["id"], send_test.TEST_ARTICLE_ID]
+            ids += [body["target"]["id"]] if event == "article.delete" else []
+            for value in ids:
+                self.assertEqual(str(uuid.UUID(value)), value)
+                self.assertEqual(uuid.UUID(value).version, 4)
+
     def test_send_test_rejects_html_response(self):
         for content_type, body in (
             ("text/html; charset=utf-8", b"OK"),

@@ -45,10 +45,11 @@ def send(method, url, body=b"", secret=SECRET, nonce=None):
 ## The body
 
 Keys in this order: `envelope_version` "1", `event`, `id` (a UUID), `occurred_at` (ISO, UTC,
-seconds), `site` `{"id": "0", "domain": "example.com"}`, `remote_id` (null for the test and the
-first publish), `article` (null for the test).
+seconds), `site` `{"id": "<a UUID v4>", "domain": "example.com"}`, `remote_id` (null for the test and the
+first publish), `article` (null for the test). Every id is a UUID sent as text; the receiver stores
+it as text, never as a number.
 
-The test article: `id` "test-<unix time>", `title` "Receiver test article (safe to delete)",
+The test article: `id` (a fresh UUID v4, so a receiver with a numeric id column fails the test), `title` "Receiver test article (safe to delete)",
 `slug` "justrank-receiver-test", `html` with a link and the Polish sentence "Zażółć gęślą jaźń.",
 `excerpt`, `featured_image_url` null, `categories` ["test"], `tags` ["test"], `canonical_url`
 null, `published_at`, `status` "publish".
