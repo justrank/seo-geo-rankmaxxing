@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.4
+
+- `seo-content-blog`: the ids JustRank sends to a REST receiver (`site.id`, `article.id`,
+  `target.id`) are UUIDs. The receiver reference now shows UUIDs in every example and says to store
+  them as text (at least 36 characters), never in a numeric column, where a UUID turns into 0 and one
+  post overwrites another. `send_test.py` sends UUIDs, so a receiver with a numeric id column fails
+  the test. The blog module reference names `external_id` a unique text column.
+
 ## 0.2.3
 
 - The variant for the Claude directory has no image files. The other variants are unchanged.
